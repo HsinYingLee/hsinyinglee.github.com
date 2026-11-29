@@ -1,384 +1,695 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f1ea">
+    <meta name="description" content="Hsin-Ying Lee is CTO &amp; Founding Member at illoca, where the team builds Plamo for architects and engineering teams. Previously, he led the 3D and 4D generation team at Snap Research.">
+    <title>Hsin-Ying Lee — Tools for the physical world</title>
+    <link rel="canonical" href="https://hsinyinglee.com/">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hsinyinglee.com/">
+    <meta property="og:title" content="Hsin-Ying Lee — Tools for the physical world">
+    <meta property="og:description" content="Hsin-Ying Lee is CTO &amp; Founding Member at illoca, where the team builds Plamo for architects and engineering teams. Previously, he led the 3D and 4D generation team at Snap Research.">
+    <meta property="og:image" content="https://hsinyinglee.com/images/profile/optimized/portfolio-share.jpg">
+    <meta property="og:image:alt" content="Hsin-Ying Lee’s portrait and title alongside a 3D brewery model created in Plamo.">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Hsin-Ying Lee — Tools for the physical world">
+    <meta name="twitter:description" content="Hsin-Ying Lee is CTO &amp; Founding Member at illoca, where the team builds Plamo for architects and engineering teams. Previously, he led the 3D and 4D generation team at Snap Research.">
+    <meta name="twitter:image" content="https://hsinyinglee.com/images/profile/optimized/portfolio-share.jpg">
+    <meta name="twitter:image:alt" content="Hsin-Ying Lee’s portrait and title alongside a 3D brewery model created in Plamo.">
+    <link rel="stylesheet" href="css/main.css?v=3">
+    <script src="js/site.js?v=3" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- CSS  -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Material+Icons&amp;family=Outfit:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/main.css?v=20260807a">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-
-  <title>Hsin-Ying Lee | CTO at illoca | AI-native 3D &amp; Architecture</title>
-  <meta name="description" content="CTO at illoca, building Plamo for editable 3D modeling in AEC and Tracing Paper for architectural design. Research in computer vision and generative AI.">
-  <meta name="keywords" content="Hsin-Ying Lee, illoca, Plamo, Tracing Paper, architecture, engineering, construction, AEC, editable parametric 3D modeling, computer vision, machine learning, 2D/3D/4D generation, Snap Research">
-  <meta name="theme-color" content="#16231f">
-  <link rel="canonical" href="https://hsinyinglee.com/">
-  <meta property="og:type" content="profile">
-  <meta property="og:title" content="Hsin-Ying Lee's Homepage">
-  <meta property="og:description" content="CTO at illoca, building Plamo, an agentic 3D workspace for architecture, engineering, and construction that turns drawings and design briefs into editable parametric models. Also working on Tracing Paper for architectural design.">
-  <meta property="og:url" content="https://hsinyinglee.com/">
-  <meta property="og:image" content="https://hsinyinglee.com/images/profile/optimized/og-1200.jpg">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Hsin-Ying Lee | CTO at illoca">
-  <meta name="twitter:description" content="Building Plamo, an agentic 3D workspace for architecture, engineering, and construction that turns drawings and design briefs into editable parametric models, and Tracing Paper for architectural design at illoca.">
-  <meta name="twitter:image" content="https://hsinyinglee.com/images/profile/optimized/og-1200.jpg">
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "ProfilePage",
-      "mainEntity": {
-        "@type": "Person",
-        "name": "Hsin-Ying Lee",
-        "url": "https://hsinyinglee.com/",
-        "image": "https://hsinyinglee.com/images/profile/optimized/og-1200.jpg",
-        "jobTitle": "CTO",
-        "description": "CTO at illoca, building Plamo, an agentic 3D workspace for architecture, engineering, and construction that turns drawings and design briefs into editable parametric models, and Tracing Paper for architectural design.",
-        "worksFor": {
-          "@type": "Organization",
-          "name": "illoca",
-          "url": "https://illoca.com/"
-        },
-        "sameAs": [
-          "https://scholar.google.com/citations?user=SeozinYAAAAJ&hl=en",
-          "https://github.com/HsinYingLee",
-          "https://twitter.com/hyjameslee"
-        ]
-      }
-    }
-  </script>
-</head>
-
-<body id="page-top">
-  <a class="skip-link" href="#main-content">Skip to main content</a>
-
-  <!-- Header -->
-  <header class="navbar-fixed">
-    <nav class="nav-custom" role="navigation" aria-label="Primary navigation">
-      <div class="nav-wrapper">
-        <a class="nav-brand" href="#page-top">Hsin-Ying Lee</a>
-        <button class="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open navigation">
-          <span class="material-icons" aria-hidden="true">menu</span>
-        </button>
-        <ul id="primary-menu" class="nav-menu">
-          <li><a class="page-scroll" href="#page-top">Home</a></li>
-          <li><a class="page-scroll" href="#illoca">Illoca</a></li>
-          <li><a class="page-scroll" href="#news">News</a></li>
-          <li><a class="page-scroll" href="#publication">Publications</a></li>
-          <li><a class="page-scroll" href="#education">Education</a></li>
-        </ul>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="wordmark" href="#top">Hsin-Ying Lee</a>
+        <nav aria-label="Main navigation">
+          <a href="#work">Work</a>
+          <a href="#research">Research</a>
+          <a href="#experience">Experience</a>
+          <a href="#publication">Publications</a>
+        </nav>
       </div>
-    </nav>
-  </header>
+    </header>
 
-  <main id="main-content">
-
-  <!-- Home -->
-  <section id="home" data-speed="0" data-type="background" class="home-section">
-    <div class="container-profile">
-      <div class="hero-shell">
-        <div class="hero-portrait">
-          <img
-            src="images/profile/me3.jpg"
-            srcset="images/profile/optimized/me3-420.webp 420w, images/profile/optimized/me3-840.webp 840w"
-            sizes="(max-width: 768px) 112px, 210px"
-            width="420"
-            height="420"
-            class="hero-avatar"
-            alt="Hsin-Ying Lee"
-            decoding="async"
-            fetchpriority="high">
-        </div>
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <div class="hero-kicker">Hsin-Ying Lee</div>
-          <h1>Building AI-native tools for designing the physical world.</h1>
-          <p class="hero-lede">
-            CTO at <a href="https://illoca.com/" target="_blank" rel="noopener noreferrer">illoca</a>, where Plamo is an agentic 3D workspace for architecture, engineering, and construction. It turns drawings and design briefs into editable, parametric models, while Tracing Paper supports architectural design.
-          </p>
-          <p>
-            My work bridges generative AI, 3D/4D visual computing, and tools for spatial design. Previously, I led the 3D/4D generation team on the Creative Vision team at Snap Research. I received my PhD from UC Merced, advised by Prof. <a href="https://faculty.ucmerced.edu/mhyang/" target="_blank" rel="noopener noreferrer">Ming-Hsuan Yang</a>.
-          </p>
-          <div class="hero-actions">
-            <a href="https://app.illoca.com/plamo" target="_blank" rel="noopener noreferrer" class="hero-button primary">Try Plamo for free</a>
-            <a href="#publication" class="hero-button">Selected research</a>
+          <p class="eyebrow"><span class="accent-dot" aria-hidden="true"></span> CTO &amp; Founding Member at illoca</p>
+          <h1 id="hero-title"><span>Hsin-Ying</span><em>Lee</em></h1>
+          <p class="hero-intro">At illoca, we build Plamo, an AI workspace for architects and engineering teams to create and refine 3D models. I previously led the 3D and 4D generation team at Snap Research.</p>
+          <div class="hero-links">
+            <a class="text-link" href="#demo"><span class="text-link-label">Watch the brewery demo</span><span class="text-link-arrow" aria-hidden="true">↓</span></a>
+            <a class="text-link" href="#research"><span class="text-link-label">Selected research</span><span class="text-link-arrow" aria-hidden="true">↓</span></a>
           </div>
-          <div class="hero-contact">
-            <span>hsinyinglee [at] illoca.com</span>
-            <div class="hero-social">
-              <a href="https://scholar.google.com/citations?user=SeozinYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="social-icon">
-                <img src="icons/googlescholar.png" alt="Google Scholar">
-              </a>
-              <a href="https://github.com/HsinYingLee" target="_blank" rel="noopener noreferrer" class="social-icon">
-                <img src="icons/github.png" alt="GitHub">
-              </a>
-              <a href="https://twitter.com/hyjameslee" target="_blank" rel="noopener noreferrer" class="social-icon">
-                <img src="icons/twitter.png" alt="Twitter">
-              </a>
+          <nav class="hero-profiles" aria-label="Professional profiles and contact">
+            <a href="https://scholar.google.com/citations?user=SeozinYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+            <a href="https://www.linkedin.com/in/hsin-ying-lee-11259aaa/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="mailto:hsinyinglee@illoca.com">Email</a>
+          </nav>
+        </div>
+
+        <figure class="hero-figure">
+          <a class="hero-case-link" href="#demo" aria-labelledby="hero-case-title">
+            <div class="hero-art">
+              <img
+                src="images/studio/brewery-fitout.jpg"
+                alt="A brewery production model with fermentation tanks and piping arranged on a factory plan."
+                width="610"
+                height="470"
+                fetchpriority="high"
+                decoding="async">
+            </div>
+            <span class="figure-title" id="hero-case-title">Brewery fit-out</span>
+          </a>
+          <figcaption><span>Modeled in Plamo · illoca</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="demo-section" id="work" aria-labelledby="demo-title">
+        <div class="demo-heading">
+          <div>
+            <p class="section-index" id="illoca">illoca · Plamo</p>
+            <h2 id="demo-title">Brewery fit-out</h2>
+          </div>
+          <div class="demo-intro">
+            <p class="demo-note">What changes when a fermentation tank comes out? Follow the cooling lines and access clearances in the brewery model.</p>
+            <a class="case-explore-link" href="https://illoca.com/plamo" target="_blank" rel="noopener noreferrer">Explore Plamo <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <div class="demo-player" id="demo">
+          <video id="demo-video" class="demo-video" controls preload="none" playsinline width="1280" height="720" poster="videos/illoca/optimized/plamo-brewery-fitout.jpg" aria-label="Brewery fit-out modeled in Plamo">
+            <source src="videos/illoca/optimized/plamo-brewery-fitout.mp4" type="video/mp4">
+            Your browser does not support embedded video. <a href="videos/illoca/optimized/plamo-brewery-fitout.mp4">Open the brewery fit-out video file</a>.
+          </video>
+          <div class="chapter-controls" role="group" aria-label="Brewery fit-out video chapters">
+            <button type="button" class="chapter-button" data-seek-to="0" aria-controls="demo-video">
+              <span class="chapter-time">00:00</span>
+              <span>Floor plan</span>
+            </button>
+            <button type="button" class="chapter-button" data-seek-to="9" aria-controls="demo-video">
+              <span class="chapter-time">00:09</span>
+              <span>3D coordination</span>
+            </button>
+            <button type="button" class="chapter-button" data-seek-to="18" aria-controls="demo-video">
+              <span class="chapter-time">00:18</span>
+              <span>Production layout</span>
+            </button>
+          </div>
+        </div>
+
+        <section class="workflow-section" aria-labelledby="plamo-demos">
+          <div class="workflow-heading">
+            <h3 id="plamo-demos">More Plamo workflows</h3>
+            <p class="workflow-intro">From coordinating a station to shaping and exporting a clubhouse.</p>
+          </div>
+          <div class="plamo-gallery">
+            <article class="plamo-demo-card">
+              <video controls preload="none" playsinline width="544" height="680" poster="videos/illoca/optimized/plamo-metro-station.jpg" aria-label="Metro station coordination in Plamo">
+                <source src="videos/illoca/optimized/plamo-metro-station.mp4" type="video/mp4">
+                Your browser does not support embedded video.
+              </video>
+              <div class="plamo-demo-caption"><h4>Metro Station Coordination</h4><a href="https://x.com/app_plamo/status/2123241684930879515" target="_blank" rel="noopener noreferrer">Original post <span aria-hidden="true">↗</span></a></div>
+            </article>
+            <article class="plamo-demo-card">
+              <video controls preload="none" playsinline width="540" height="960" poster="videos/illoca/optimized/plamo-office-layout.jpg" aria-label="Office layout options in Plamo">
+                <source src="videos/illoca/optimized/plamo-office-layout.mp4" type="video/mp4">
+                Your browser does not support embedded video.
+              </video>
+              <div class="plamo-demo-caption"><h4>Office Layout Options</h4><a href="https://x.com/app_plamo/status/2112605965648527807" target="_blank" rel="noopener noreferrer">Original post <span aria-hidden="true">↗</span></a></div>
+            </article>
+            <article class="plamo-demo-card">
+              <video controls preload="none" playsinline width="540" height="960" poster="videos/illoca/optimized/plamo-structural-buildup.jpg" aria-label="Structural buildup in Plamo">
+                <source src="videos/illoca/optimized/plamo-structural-buildup.mp4" type="video/mp4">
+                Your browser does not support embedded video.
+              </video>
+              <div class="plamo-demo-caption"><h4>Structural Buildup</h4><a href="https://x.com/app_plamo/status/2116262080655376483" target="_blank" rel="noopener noreferrer">Original post <span aria-hidden="true">↗</span></a></div>
+            </article>
+            <article class="plamo-demo-card">
+              <video controls preload="none" playsinline width="540" height="960" poster="videos/illoca/optimized/plamo-tennis-export.jpg" aria-label="Tennis clubhouse export from Plamo">
+                <source src="videos/illoca/optimized/plamo-tennis-export.mp4" type="video/mp4">
+                Your browser does not support embedded video.
+              </video>
+              <div class="plamo-demo-caption"><h4>Tennis Clubhouse Export</h4><a href="https://www.instagram.com/p/DeSBzPAGkTI/" target="_blank" rel="noopener noreferrer">Original post <span aria-hidden="true">↗</span></a></div>
+            </article>
+          </div>
+        </section>
+      </section>
+
+      <section class="research-section section-wrap" id="research" aria-labelledby="research-title">
+        <div class="research-intro">
+          <h2 id="research-title">Research</h2>
+          <p>Generative systems for images, video, and editable 3D worlds.</p>
+        </div>
+
+        <div id="publication">
+          <div class="publication-index" id="publication-index">
+          <!-- Regenerate this archive with `node scripts/generate-research.mjs` from data/publications.json. -->
+          <div class="publication-controls" id="publication-controls" hidden>
+            <div class="scope-control-row">
+              <div class="scope-controls" role="group" aria-label="Publication scope">
+                <button type="button" class="scope-button" data-scope="selected" aria-pressed="true">Selected research</button>
+                <button type="button" class="scope-button" data-scope="all" aria-pressed="false">All publications</button>
+              </div>
+              <button type="button" id="research-preview-toggle" class="research-preview-toggle" aria-pressed="false" hidden>Play previews</button>
+            </div>
+            <div class="category-controls" role="group" aria-label="Filter publications by category">
+              <button type="button" class="category-button" data-category="all" aria-pressed="true">All</button>
+              <button type="button" class="category-button" data-category="image" aria-pressed="false">Image</button>
+              <button type="button" class="category-button" data-category="video" aria-pressed="false">Video</button>
+              <button type="button" class="category-button" data-category="3d" aria-pressed="false">3D/4D</button>
+              <button type="button" class="category-button" data-category="other" aria-pressed="false">Others</button>
+            </div>
+            <label class="publication-search-label" for="publication-search">Search title, author, or venue</label>
+            <input id="publication-search" class="publication-search" type="search" autocomplete="off" placeholder="Search publications">
+            <p id="publication-count" class="publication-count" aria-live="polite" aria-atomic="true"></p>
+          </div>
+          <p id="publication-status" class="publication-status" role="status" aria-live="polite">The complete chronological archive is listed below. Search and filters require JavaScript.</p>
+          <div id="publication-results" class="publication-results">
+            <div id="publication-selected-results" class="publication-selected-results" hidden></div>
+            <div id="publication-archive" class="publication-archive">
+              <!-- generated-publication-archive:start -->
+<div class="publication-year-grid">
+          <section class="publication-year" data-publication-year aria-labelledby="publication-year-2025">
+            <h3 id="publication-year-2025">2025</h3>
+            <ul>
+            <li class="publication-record" data-publication-record data-year="2025" data-category="3d" data-featured="false" data-description="" data-image-path="" data-video-path="videos/publications/t2bs-retargeting.mp4" data-poster-path="videos/publications/optimized/t2bs-retargeting.jpg">
+              <div>
+                <h4 class="publication-title">T2Bs: Text-to-Character Blendshapes via Video Generation</h4>
+                <p class="publication-authors">Jiahao Luo, Chaoyang Wang, Michael Vasilkovsky, Vladislav Shakhrai, Di Liu, Peiye Zhuang, Sergey Tulyakov, Peter Wonka, <strong class="publication-self-author">Hsin-Ying Lee</strong>, James Davis, Jian Wang</p>
+                <p class="publication-venue">ICCV 2025</p>
+              </div>
+              <div class="publication-record-links" aria-label="T2Bs: Text-to-Character Blendshapes via Video Generation links"><a href="https://arxiv.org/abs/2509.10678" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://snap-research.github.io/T2Bs/" target="_blank" rel="noopener noreferrer">Project</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2025" data-category="3d" data-featured="true" data-description="" data-image-path="" data-video-path="videos/publications/cvpr25_4realvideo.mp4" data-poster-path="videos/publications/optimized/cvpr25_4realvideo.jpg">
+              <div>
+                <h4 class="publication-title">4Real-Video: Learning Generalizable Photo-realistic 4D Video Diffusion</h4>
+                <p class="publication-authors">Chaoyang Wang, Peiye Zhuang, Tuan Duc Ngo, Willi Menapace, Aliaksandr Siarohin, Michael Vasilkovsky, Ivan Skorokhodov, Sergey Tulyakov, Peter Wonka, <strong class="publication-self-author">Hsin-Ying Lee</strong></p>
+                <p class="publication-venue">CVPR 2025 (Highlight)</p>
+              </div>
+              <div class="publication-record-links" aria-label="4Real-Video: Learning Generalizable Photo-realistic 4D Video Diffusion links"><a href="https://arxiv.org/pdf/2412.04462" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://snap-research.github.io/4Real-Video/" target="_blank" rel="noopener noreferrer">Project</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2025" data-category="3d" data-featured="false" data-description="" data-image-path="images/publications/cvpr25_preditor3d.svg" data-video-path="" data-poster-path="">
+              <div>
+                <h4 class="publication-title">PrEditor3D: Fast and Precise 3D Shape Editing</h4>
+                <p class="publication-authors">Ziya Erkoç, Can Gümeli, Chaoyang Wang, Matthias Nießner, Angela Dai, Peter Wonka, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Peiye Zhuang</p>
+                <p class="publication-venue">CVPR 2025</p>
+              </div>
+              <div class="publication-record-links" aria-label="PrEditor3D: Fast and Precise 3D Shape Editing links"><a href="https://arxiv.org/pdf/2412.06592" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://ziyaerkoc.com/preditor3d/" target="_blank" rel="noopener noreferrer">Project</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2025" data-category="3d" data-featured="false" data-description="" data-image-path="images/publications/cvpr25_uniphy.png" data-video-path="" data-poster-path="">
+              <div>
+                <h4 class="publication-title">UniPhy: Learning a Unified Constitutive Model for Inverse Physics Simulation</h4>
+                <p class="publication-authors">Himangi Mittal, Peiye Zhuang, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Shubham Tulsiani</p>
+                <p class="publication-venue">CVPR 2025</p>
+              </div>
+              <div class="publication-record-links" aria-label="UniPhy: Learning a Unified Constitutive Model for Inverse Physics Simulation links"><a href="https://openreview.net/pdf?id=LWd3njmIQd" target="_blank" rel="noopener noreferrer">Paper</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2025" data-category="3d" data-featured="true" data-description="" data-image-path="" data-video-path="videos/publications/optimized/iclr25_delta.mp4" data-poster-path="videos/publications/optimized/iclr25_delta.jpg">
+              <div>
+                <h4 class="publication-title">DELTA: Dense Efficient Long-range 3D Tracking for Any Video</h4>
+                <p class="publication-authors">Tuan Duc Ngo, Peiye Zhuang, Evangelos Kalogerakis, Chuang Gan, Sergey Tulyakov, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Chaoyang Wang</p>
+                <p class="publication-venue">ICLR 2025</p>
+              </div>
+              <div class="publication-record-links" aria-label="DELTA: Dense Efficient Long-range 3D Tracking for Any Video links"><a href="https://arxiv.org/abs/2410.24211" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://snap-research.github.io/DELTA/" target="_blank" rel="noopener noreferrer">Project</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2025" data-category="video" data-featured="true" data-description="" data-image-path="" data-video-path="videos/publications/optimized/iclr25_vd3d.mp4" data-poster-path="videos/publications/optimized/iclr25_vd3d.jpg">
+              <div>
+                <h4 class="publication-title">VD3D: Taming Large Video Diffusion Transformers for 3D Camera Control</h4>
+                <p class="publication-authors">Sherwin Bahmani, Ivan Skorokhodov, Aliaksandr Siarohin, Willi Menapace, Guocheng Qian, Michael Vasilkovsky, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Chaoyang Wang, Jiaxu Zou, Andrea Tagliasacchi, David B. Lindell, Sergey Tulyakov</p>
+                <p class="publication-venue">ICLR 2025</p>
+              </div>
+              <div class="publication-record-links" aria-label="VD3D: Taming Large Video Diffusion Transformers for 3D Camera Control links"><a href="https://arxiv.org/abs/2407.12781" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://snap-research.github.io/vd3d/" target="_blank" rel="noopener noreferrer">Project</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2025" data-category="3d" data-featured="false" data-description="" data-image-path="" data-video-path="videos/publications/optimized/iclr25_gtr.mp4" data-poster-path="videos/publications/optimized/iclr25_gtr.jpg">
+              <div>
+                <h4 class="publication-title">GTR: Improving Large 3D Reconstruction Models through Geometry and Texture Refinement</h4>
+                <p class="publication-authors">Peiye Zhuang, Songfang Han, Chaoyang Wang, Aliaksandr Siarohin, Jiaxu Zou, Michael Vasilkovsky, Vladislav Shakhrai, Sergei Korolev, Sergey Tulyakov, <strong class="publication-self-author">Hsin-Ying Lee</strong></p>
+                <p class="publication-venue">ICLR 2025</p>
+              </div>
+              <div class="publication-record-links" aria-label="GTR: Improving Large 3D Reconstruction Models through Geometry and Texture Refinement links"><a href="https://openreview.net/pdf?id=Oxpkn0YLG1" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://snap-research.github.io/GTR/" target="_blank" rel="noopener noreferrer">Project</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2025" data-category="3d" data-featured="false" data-description="" data-image-path="" data-video-path="videos/publications/optimized/iclr25_3ditscene.mp4" data-poster-path="videos/publications/optimized/iclr25_3ditscene.jpg">
+              <div>
+                <h4 class="publication-title">3DitScene: Editing Any Scene via Language-guided Disentangled Gaussian Splatting</h4>
+                <p class="publication-authors">Qihang Zhang, Yinghao Xu, Chaoyang Wang, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Gordon Wetzstein, Bolei Zhou, Ceyuan Yang</p>
+                <p class="publication-venue">ICLR 2025</p>
+              </div>
+              <div class="publication-record-links" aria-label="3DitScene: Editing Any Scene via Language-guided Disentangled Gaussian Splatting links"><a href="https://arxiv.org/abs/2405.18424" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://zqh0253.github.io/3DitScene/" target="_blank" rel="noopener noreferrer">Project</a></div>
+            </li>
+            </ul>
+          </section>
+          <section class="publication-year" data-publication-year aria-labelledby="publication-year-2024">
+            <h3 id="publication-year-2024">2024</h3>
+            <ul>
+            <li class="publication-record" data-publication-record data-year="2024" data-category="3d" data-featured="true" data-description="" data-image-path="" data-video-path="videos/publications/optimized/nips24_4real.mp4" data-poster-path="videos/publications/optimized/nips24_4real.jpg">
+              <div>
+                <h4 class="publication-title">4Real: Towards Photorealistic 4D Scene Generation via Video Diffusion Models</h4>
+                <p class="publication-authors">Heng Yu, Chaoyang Wang, Peiye Zhuang, Willi Menapace, Aliaksandr Siarohin, Junli Cao, Laszlo A Jeni, Sergey Tulyakov, <strong class="publication-self-author">Hsin-Ying Lee</strong></p>
+                <p class="publication-venue">NeurIPS 2024</p>
+              </div>
+              <div class="publication-record-links" aria-label="4Real: Towards Photorealistic 4D Scene Generation via Video Diffusion Models links"><a href="https://arxiv.org/abs/2406.07472" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://snap-research.github.io/4Real/" target="_blank" rel="noopener noreferrer">Project</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2024" data-category="3d" data-featured="false" data-description="" data-image-path="" data-video-path="videos/publications/optimized/eccv24_upfusion.mp4" data-poster-path="videos/publications/optimized/eccv24_upfusion.jpg">
+              <div>
+                <h4 class="publication-title">UpFusion: Novel View Diffusion from Unposed Sparse View Observations</h4>
+                <p class="publication-authors">Bharath Raj Nagoor Kani, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Sergey Tulyakov, Shubham Tulsiani</p>
+                <p class="publication-venue">ECCV 2024</p>
+              </div>
+              <div class="publication-record-links" aria-label="UpFusion: Novel View Diffusion from Unposed Sparse View Observations links"><a href="https://arxiv.org/pdf/2312.06661" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://upfusion3d.github.io/" target="_blank" rel="noopener noreferrer">Project</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2024" data-category="3d" data-featured="true" data-description="" data-image-path="" data-video-path="videos/publications/optimized/cvpr24_scenetex.mp4" data-poster-path="videos/publications/optimized/cvpr24_scenetex.jpg">
+              <div>
+                <h4 class="publication-title">SceneTex: High-quality texture synthesis for indoor scenes via diffusion priors</h4>
+                <p class="publication-authors">Dave Zhenyu Chen, Haoxuan Li, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Sergey Tulyakov, Matthias Nießner</p>
+                <p class="publication-venue">CVPR 2024 (Spotlight)</p>
+              </div>
+              <div class="publication-record-links" aria-label="SceneTex: High-quality texture synthesis for indoor scenes via diffusion priors links"><a href="https://daveredrum.github.io/SceneTex/static/SceneTex.pdf" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://daveredrum.github.io/SceneTex/" target="_blank" rel="noopener noreferrer">Project</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2024" data-category="video" data-featured="true" data-description="" data-image-path="images/publications/cvpr24_panda.png" data-video-path="" data-poster-path="">
+              <div>
+                <h4 class="publication-title">Panda-70M: Captioning 70M Videos with Multiple Cross-Modality Teachers</h4>
+                <p class="publication-authors">Tsai-Shien Chen, Aliaksandr Siarohin, Willi Menapace, Ekaterina Deyneka, Hsiang-wei Chao, Byung Eun Jeon, Yuwei Fang, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Jian Ren, Ming-Hsuan Yang, Sergey Tulyakov</p>
+                <p class="publication-venue">CVPR 2024</p>
+              </div>
+              <div class="publication-record-links" aria-label="Panda-70M: Captioning 70M Videos with Multiple Cross-Modality Teachers links"><a href="https://arxiv.org/abs/2402.19479" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://snap-research.github.io/Panda-70M/" target="_blank" rel="noopener noreferrer">Project</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2024" data-category="3d" data-featured="false" data-description="" data-image-path="" data-video-path="videos/publications/optimized/cvpr24_scenewiz.mp4" data-poster-path="videos/publications/optimized/cvpr24_scenewiz.jpg">
+              <div>
+                <h4 class="publication-title">Scenewiz3d: Towards text-guided 3d scene composition</h4>
+                <p class="publication-authors">Qihang Zhang, Chaoyang Wang, Aliaksandr Siarohin, Peiye Zhuang, Yinghao Xu, Ceyuan Yang, Dahua Lin, Bolei Zhou, Sergey Tulyakov, <strong class="publication-self-author">Hsin-Ying Lee</strong></p>
+                <p class="publication-venue">CVPR 2024</p>
+              </div>
+              <div class="publication-record-links" aria-label="Scenewiz3d: Towards text-guided 3d scene composition links"><a href="https://zqh0253.github.io/SceneWiz3D/media/scenewiz3d.pdf" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://zqh0253.github.io/SceneWiz3D/" target="_blank" rel="noopener noreferrer">Project</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2024" data-category="image" data-featured="false" data-description="" data-image-path="images/publications/cvpr24_dmp.png" data-video-path="" data-poster-path="">
+              <div>
+                <h4 class="publication-title">Exploiting Diffusion Prior for Generalizable Dense Prediction</h4>
+                <p class="publication-authors">Hsin-Ying Lee, Hung-Yu Tseng, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Ming-Hsuan Yang</p>
+                <p class="publication-venue">CVPR 2024</p>
+              </div>
+              <div class="publication-record-links" aria-label="Exploiting Diffusion Prior for Generalizable Dense Prediction links"><a href="https://arxiv.org/abs/2311.18832" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://shinying.github.io/dmp/" target="_blank" rel="noopener noreferrer">Project</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2024" data-category="3d" data-featured="true" data-description="" data-image-path="" data-video-path="videos/publications/optimized/iclr24_magic123.mp4" data-poster-path="videos/publications/optimized/iclr24_magic123.jpg">
+              <div>
+                <h4 class="publication-title">Magic123: One Image to High-Quality 3D Object Generation Using Both 2D and 3D Diffusion Priors</h4>
+                <p class="publication-authors">Guocheng Qian, Jinjie Mai, Abdullah Hamdi, Jian Ren, Aliaksandr Siarohin, Bing Li, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Ivan Skorokhodov, Peter Wonka, Sergey Tulyakov, Bernard Ghanem</p>
+                <p class="publication-venue">ICLR 2024</p>
+              </div>
+              <div class="publication-record-links" aria-label="Magic123: One Image to High-Quality 3D Object Generation Using Both 2D and 3D Diffusion Priors links"><a href="https://arxiv.org/abs/2306.17843" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://guochengqian.github.io/project/magic123/" target="_blank" rel="noopener noreferrer">Project</a></div>
+            </li>
+            </ul>
+          </section>
+          <section class="publication-year" data-publication-year aria-labelledby="publication-year-2023">
+            <h3 id="publication-year-2023">2023</h3>
+            <ul>
+            <li class="publication-record" data-publication-record data-year="2023" data-category="video" data-featured="false" data-description="" data-image-path="" data-video-path="videos/publications/optimized/siggraphasia23_text2cine.mp4" data-poster-path="videos/publications/optimized/siggraphasia23_text2cine.jpg">
+              <div>
+                <h4 class="publication-title">Text-Guided Synthesis of Eulerian Cinemagraphs</h4>
+                <p class="publication-authors">Aniruddha Mahapatra, Aliaksandr Siarohin, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Sergey Tulyakov, Jun-Yan Zhu</p>
+                <p class="publication-venue">SIGGRAPH Asia 2023</p>
+              </div>
+              <div class="publication-record-links" aria-label="Text-Guided Synthesis of Eulerian Cinemagraphs links"><a href="https://arxiv.org/abs/2307.03190" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://text2cinemagraph.github.io/website/" target="_blank" rel="noopener noreferrer">Project</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2023" data-category="3d" data-featured="true" data-description="" data-image-path="images/publications/iccv23_text2tex.jpeg" data-video-path="" data-poster-path="">
+              <div>
+                <h4 class="publication-title">Text2Tex: Text-driven texture synthesis via diffusion models</h4>
+                <p class="publication-authors">Dave Zhenyu Chen, Yawar Siddiqui, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Sergey Tulyakov, Matthias Nießner</p>
+                <p class="publication-venue">ICCV 2023</p>
+              </div>
+              <div class="publication-record-links" aria-label="Text2Tex: Text-driven texture synthesis via diffusion models links"><a href="https://arxiv.org/abs/2303.11396" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://daveredrum.github.io/Text2Tex/" target="_blank" rel="noopener noreferrer">Project</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2023" data-category="3d" data-featured="true" data-description="" data-image-path="images/publications/iccv23_infinicity.jpeg" data-video-path="" data-poster-path="">
+              <div>
+                <h4 class="publication-title">InfiniCity: Infinite-Scale City Synthesis</h4>
+                <p class="publication-authors">Chieh Hubert Lin, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Willi Menapace, Menglei Chai, Aliaksandr Siarohin, Ming-Hsuan Yang, Sergey Tulyakov</p>
+                <p class="publication-venue">ICCV 2023</p>
+              </div>
+              <div class="publication-record-links" aria-label="InfiniCity: Infinite-Scale City Synthesis links"><a href="https://arxiv.org/abs/2301.09637" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://hubert0527.github.io/infinicity/" target="_blank" rel="noopener noreferrer">Project</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2023" data-category="other" data-featured="false" data-description="" data-image-path="images/publications/icml23_ppp.png" data-video-path="" data-poster-path="">
+              <div>
+                <h4 class="publication-title">Unveiling The Mask of Position-Information Pattern Through the Mist of Image Features</h4>
+                <p class="publication-authors">Chieh Hubert Lin, Hung-Yu Tseng, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Maneesh Kumar Singh, Ming-Hsuan Yang</p>
+                <p class="publication-venue">ICML 2023</p>
+              </div>
+              <div class="publication-record-links" aria-label="Unveiling The Mask of Position-Information Pattern Through the Mist of Image Features links"><a href="https://proceedings.mlr.press/v202/lin23k/lin23k.pdf" target="_blank" rel="noopener noreferrer">Paper</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2023" data-category="3d" data-featured="false" data-description="" data-image-path="" data-video-path="videos/publications/optimized/cvpr23_3DAvatargan.mp4" data-poster-path="videos/publications/optimized/cvpr23_3DAvatargan.jpg">
+              <div>
+                <h4 class="publication-title">3DAvatarGAN: Bridging Domains for Personalized Editable Avatars</h4>
+                <p class="publication-authors">Rameen Abdal, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Peihao Zhu, Menglei Chai, Aliaksandr Siarohin, Peter Wonka, Sergey Tulyakov</p>
+                <p class="publication-venue">CVPR 2023</p>
+              </div>
+              <div class="publication-record-links" aria-label="3DAvatarGAN: Bridging Domains for Personalized Editable Avatars links"><a href="https://arxiv.org/abs/2301.02700" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://rameenabdal.github.io/3DAvatarGAN/" target="_blank" rel="noopener noreferrer">Project</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2023" data-category="3d" data-featured="true" data-description="" data-image-path="images/publications/cvpr23_sdfusion.png" data-video-path="" data-poster-path="">
+              <div>
+                <h4 class="publication-title">SDFusion: Multimodal 3D Shape Completion, Reconstruction, and Generation</h4>
+                <p class="publication-authors">Yen-Chi Cheng, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Sergey Tulyakov, Alexander Schwing, Liangyan Gui</p>
+                <p class="publication-venue">CVPR 2023</p>
+              </div>
+              <div class="publication-record-links" aria-label="SDFusion: Multimodal 3D Shape Completion, Reconstruction, and Generation links"><a href="https://arxiv.org/abs/2212.04493" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://yccyenchicheng.github.io/SDFusion/" target="_blank" rel="noopener noreferrer">Project</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2023" data-category="image" data-featured="false" data-description="" data-image-path="images/publications/cvpr23_makeastory.png" data-video-path="" data-poster-path="">
+              <div>
+                <h4 class="publication-title">Make-A-Story: Visual Memory Conditioned Consistent Story Generation</h4>
+                <p class="publication-authors">Tanzila Rahman, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Jian Ren, Sergey Tulyakov, Shweta Mahajan, Leonid Sigal</p>
+                <p class="publication-venue">CVPR 2023</p>
+              </div>
+              <div class="publication-record-links" aria-label="Make-A-Story: Visual Memory Conditioned Consistent Story Generation links"><a href="https://arxiv.org/abs/2211.13319" target="_blank" rel="noopener noreferrer">Paper</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2023" data-category="3d" data-featured="true" data-description="" data-image-path="images/publications/cvpr23_discoscene.jpeg" data-video-path="" data-poster-path="">
+              <div>
+                <h4 class="publication-title">DiscoScene: Spatially Disentangled Generative Radiance Field for Controllable 3D-aware Scene Synthesis</h4>
+                <p class="publication-authors">Yinghao Xu, Menglei Chai, Zifan Shi, Sida Peng, Ivan Skorokhodov, Aliaksandr Siarohin, Ceyuan Yang, Yujun Shen, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Bolei Zhou, Sergey Tulyakov</p>
+                <p class="publication-venue">CVPR 2023 (Highlight)</p>
+              </div>
+              <div class="publication-record-links" aria-label="DiscoScene: Spatially Disentangled Generative Radiance Field for Controllable 3D-aware Scene Synthesis links"><a href="https://snap-research.github.io/discoscene/contents/discoscene.pdf" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://snap-research.github.io/discoscene/" target="_blank" rel="noopener noreferrer">Project</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2023" data-category="3d" data-featured="false" data-description="" data-image-path="images/publications/uva.png" data-video-path="" data-poster-path="">
+              <div>
+                <h4 class="publication-title">Unsupervised Volumetric Animation</h4>
+                <p class="publication-authors">Aliaksandr Siarohin, Willi Menapace, Ivan Skorokhodov, Kyle Olszewski, Jian Ren, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Menglei Chai, Sergey Tulyakov</p>
+                <p class="publication-venue">CVPR 2023</p>
+              </div>
+              <div class="publication-record-links" aria-label="Unsupervised Volumetric Animation links"><a href="https://arxiv.org/abs/2301.11326" target="_blank" rel="noopener noreferrer">Paper</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2023" data-category="3d" data-featured="false" data-description="" data-image-path="images/publications/iclr23_3dgp.png" data-video-path="" data-poster-path="">
+              <div>
+                <h4 class="publication-title">3D Generation on ImageNet</h4>
+                <p class="publication-authors">Ivan Skorokhodov, Aliaksandr Siarohin, Yinghao Xu, Jian Ren, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Peter Wonka, Sergey Tulyakov</p>
+                <p class="publication-venue">ICLR 2023 (oral)</p>
+              </div>
+              <div class="publication-record-links" aria-label="3D Generation on ImageNet links"><a href="https://openreview.net/forum?id=U2WjB9xxZ9q" target="_blank" rel="noopener noreferrer">Paper</a></div>
+            </li>
+            </ul>
+          </section>
+          <section class="publication-year" data-publication-year aria-labelledby="publication-year-2022">
+            <h3 id="publication-year-2022">2022</h3>
+            <ul>
+            <li class="publication-record" data-publication-record data-year="2022" data-category="3d" data-featured="false" data-description="" data-image-path="images/publications/cm3d.png" data-video-path="" data-poster-path="">
+              <div>
+                <h4 class="publication-title">Cross-Modal 3D Shape Generation and Manipulation</h4>
+                <p class="publication-authors">Zezhou Cheng, Menglei Chai, Jian Ren, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Kyle Olszewski, Zeng Huang, Subhransu Maji, Sergey Tulyakov</p>
+                <p class="publication-venue">ECCV 2022</p>
+              </div>
+              <div class="publication-record-links" aria-label="Cross-Modal 3D Shape Generation and Manipulation links"><a href="https://arxiv.org/abs/2207.11795" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://people.cs.umass.edu/~zezhoucheng/edit3d/" target="_blank" rel="noopener noreferrer">Project</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2022" data-category="image" data-featured="false" data-description="" data-image-path="images/publications/eccv22_vqi2i.png" data-video-path="" data-poster-path="">
+              <div>
+                <h4 class="publication-title">Vector Quantized Image-to-Image Translation</h4>
+                <p class="publication-authors">Yu-Jie Chen, Shin-I Cheng, Wei-Chen Chiu, Hung-Yu Tseng, <strong class="publication-self-author">Hsin-Ying Lee</strong></p>
+                <p class="publication-venue">ECCV 2022</p>
+              </div>
+              <div class="publication-record-links" aria-label="Vector Quantized Image-to-Image Translation links"><a href="https://arxiv.org/abs/2205.07680" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://github.com/cyj407/VQ-I2I" target="_blank" rel="noopener noreferrer">Project</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2022" data-category="video" data-featured="false" data-description="" data-image-path="" data-video-path="videos/publications/optimized/eccv22_mmvid.mp4" data-poster-path="videos/publications/optimized/eccv22_mmvid.jpg">
+              <div>
+                <h4 class="publication-title">Show Me What and Tell Me How: Video Synthesis via Multimodal Conditioning</h4>
+                <p class="publication-authors">Ligong Han, Jian Ren, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Francesco Barbieri, Kyle Olszewski, Shervin Minaee, Dimitris Metaxas, Sergey Tulyakov</p>
+                <p class="publication-venue">ECCV 2022</p>
+              </div>
+              <div class="publication-record-links" aria-label="Show Me What and Tell Me How: Video Synthesis via Multimodal Conditioning links"><a href="https://arxiv.org/abs/2203.02573" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://github.com/snap-research/MMVID" target="_blank" rel="noopener noreferrer">Project</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2022" data-category="image" data-featured="false" data-description="" data-image-path="images/publications/cvpr22_inout.png" data-video-path="" data-poster-path="">
+              <div>
+                <h4 class="publication-title">In&amp;Out: Diverse Image Outpainting via GAN Inversion</h4>
+                <p class="publication-authors">Yen-Chi Cheng, Chieh Hubert Lin, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Jian Ren, Sergey Tulyakov, Ming-Hsuan Yang</p>
+                <p class="publication-venue">CVPR 2022</p>
+              </div>
+              <div class="publication-record-links" aria-label="In&amp;Out: Diverse Image Outpainting via GAN Inversion links"><a href="https://arxiv.org/abs/2104.00675" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://yccyenchicheng.github.io/InOut/" target="_blank" rel="noopener noreferrer">Project</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2022" data-category="image" data-featured="false" data-description="" data-image-path="images/publications/iclr22_infinityGAN.png" data-video-path="" data-poster-path="">
+              <div>
+                <h4 class="publication-title">InfinityGAN: Towards Infinite-Resolution Image Synthesis</h4>
+                <p class="publication-authors">Chieh Hubert Lin, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Yen-Chi Cheng, Sergey Tulyakov, Ming-Hsuan Yang</p>
+                <p class="publication-venue">ICLR 2022</p>
+              </div>
+              <div class="publication-record-links" aria-label="InfinityGAN: Towards Infinite-Resolution Image Synthesis links"><a href="https://arxiv.org/abs/2104.03963" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://hubert0527.github.io/infinityGAN/" target="_blank" rel="noopener noreferrer">Project</a></div>
+            </li>
+            </ul>
+          </section>
+          <section class="publication-year" data-publication-year aria-labelledby="publication-year-2021">
+            <h3 id="publication-year-2021">2021</h3>
+            <ul>
+            <li class="publication-record" data-publication-record data-year="2021" data-category="other" data-featured="false" data-description="" data-image-path="images/publications/nips21_avvp.png" data-video-path="" data-poster-path="">
+              <div>
+                <h4 class="publication-title">Exploring Cross-Video and Cross-Modality Signals for Weakly-Supervised Audio-Visual Video Parsing</h4>
+                <p class="publication-authors">Yan-Bo Lin, Hung-Yu Tseng, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Yen-Yu Lin, and Ming-Hsuan Yang</p>
+                <p class="publication-venue">NeurIPS 2021</p>
+              </div>
+              <div class="publication-record-links" aria-label="Exploring Cross-Video and Cross-Modality Signals for Weakly-Supervised Audio-Visual Video Parsing links"><a href="https://openreview.net/pdf?id=V5V1vGrI2z" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://github.com/GenjiB/CM-Co-Occurrence-AVVP" target="_blank" rel="noopener noreferrer">Project</a></div>
+            </li>
+            </ul>
+          </section>
+          <section class="publication-year" data-publication-year aria-labelledby="publication-year-2020">
+            <h3 id="publication-year-2020">2020</h3>
+            <ul>
+            <li class="publication-record" data-publication-record data-year="2020" data-category="image" data-featured="false" data-description="" data-image-path="images/publications/ijcv20_sav.png" data-video-path="" data-poster-path="">
+              <div>
+                <h4 class="publication-title">Continuous and Diverse Image-to-Image Translation via Signed Attribute Vectors</h4>
+                <p class="publication-authors">Qi Mao, Hung-Yu Tseng, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Jia-Bin Huang, Siwei Ma, Ming-Hsuan Yang</p>
+                <p class="publication-venue">IJCV 2020</p>
+              </div>
+              <div class="publication-record-links" aria-label="Continuous and Diverse Image-to-Image Translation via Signed Attribute Vectors links"><a href="https://arxiv.org/abs/2011.01215" target="_blank" rel="noopener noreferrer">Paper</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2020" data-category="image" data-featured="false" data-description="" data-image-path="images/publications/RetrieveGAN.png" data-video-path="" data-poster-path="">
+              <div>
+                <h4 class="publication-title">RetrieveGAN: Image Synthesis via Differentiable Patch Retrieval</h4>
+                <p class="publication-authors">Hung-Yu Tseng, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Lu Jiang, Ming-Hsuan Yang, Weilong Yang</p>
+                <p class="publication-venue">ECCV 2020</p>
+              </div>
+              <div class="publication-record-links" aria-label="RetrieveGAN: Image Synthesis via Differentiable Patch Retrieval links"><a href="https://arxiv.org/abs/2007.08513" target="_blank" rel="noopener noreferrer">Paper</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2020" data-category="image" data-featured="false" data-description="" data-image-path="images/publications/SegVAE.png" data-video-path="" data-poster-path="">
+              <div>
+                <h4 class="publication-title">Controllable Image Synthesis via SegVAE</h4>
+                <p class="publication-authors">Yen-Chi Cheng, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Min Sun, Ming-Hsuan Yang</p>
+                <p class="publication-venue">ECCV 2020</p>
+              </div>
+              <div class="publication-record-links" aria-label="Controllable Image Synthesis via SegVAE links"><a href="https://arxiv.org/abs/2007.08397" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://github.com/yccyenchicheng/SegVAE" target="_blank" rel="noopener noreferrer">Code</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2020" data-category="image" data-featured="false" data-description="" data-image-path="images/publications/SemanticViewSyn.png" data-video-path="" data-poster-path="">
+              <div>
+                <h4 class="publication-title">Semantic View Synthesis</h4>
+                <p class="publication-authors">Hsin-Ping Huang, Hung-Yu Tseng, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Jia-Bin Huang</p>
+                <p class="publication-venue">ECCV 2020</p>
+              </div>
+              <div class="publication-record-links" aria-label="Semantic View Synthesis links"><a href="https://arxiv.org/abs/2008.10598" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://github.com/hhsinping/svs" target="_blank" rel="noopener noreferrer">Code</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2020" data-category="image" data-featured="false" data-description="" data-image-path="images/publications/paper_layout.png" data-video-path="" data-poster-path="">
+              <div>
+                <h4 class="publication-title">Neural Design Network: Graphic Layout Generation with Constraints</h4>
+                <p class="publication-authors"><strong class="publication-self-author">Hsin-Ying Lee</strong>, Weilong Yang, Lu Jiang, Madison Le, Irfan Essa, Haifeng Gong, Ming-Hsuan Yang</p>
+                <p class="publication-venue">ECCV 2020 (spotlight)</p>
+              </div>
+              <div class="publication-record-links" aria-label="Neural Design Network: Graphic Layout Generation with Constraints links"><a href="https://arxiv.org/abs/1912.09421" target="_blank" rel="noopener noreferrer">Paper</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2020" data-category="other" data-featured="false" data-description="" data-image-path="images/publications/paper_iclr.png" data-video-path="" data-poster-path="">
+              <div>
+                <h4 class="publication-title">Cross-Domain Few-Shot Classification via Learned Feature-Wise Transformation</h4>
+                <p class="publication-authors">Hung-Yu Tseng, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Jia-Bin Huang, Ming-Hsuan Yang</p>
+                <p class="publication-venue">ICLR 2020</p>
+              </div>
+              <div class="publication-record-links" aria-label="Cross-Domain Few-Shot Classification via Learned Feature-Wise Transformation links"><a href="https://openreview.net/pdf?id=SJl5Np4tPr" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://github.com/hytseng0509/CrossDomainFewShot" target="_blank" rel="noopener noreferrer">Code</a></div>
+            </li>
+            </ul>
+          </section>
+          <section class="publication-year" data-publication-year aria-labelledby="publication-year-2019">
+            <h3 id="publication-year-2019">2019</h3>
+            <ul>
+            <li class="publication-record" data-publication-record data-year="2019" data-category="video" data-featured="true" data-description="" data-image-path="" data-video-path="videos/publications/optimized/nips19_dance.mp4" data-poster-path="videos/publications/optimized/nips19_dance.jpg">
+              <div>
+                <h4 class="publication-title">Dancing to Music</h4>
+                <p class="publication-authors"><strong class="publication-self-author">Hsin-Ying Lee</strong>, Xiaodong Yang, Ming-Yu Liu, Ting-Chun Wang, Yu-Ding Lu, Ming-Hsuan Yang, Jan Kautz</p>
+                <p class="publication-venue">NeurIPS 2019</p>
+              </div>
+              <div class="publication-record-links" aria-label="Dancing to Music links"><a href="https://arxiv.org/abs/1911.02001" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://github.com/NVlabs/Dancing2Music" target="_blank" rel="noopener noreferrer">Code</a><a href="https://hsinyinglee.com/Project_page/Dancing2Music/demo.zip" target="_blank" rel="noopener noreferrer">Demo code</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2019" data-category="other" data-featured="false" data-description="" data-image-path="images/publications/audioSpatial.png" data-video-path="" data-poster-path="">
+              <div>
+                <h4 class="publication-title">Self-supervised Audio Spatialization with Correspondence Classifier</h4>
+                <p class="publication-authors">Yu-Ding Lu, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Hung-Yu Tseng, Ming-Hsuan Yang</p>
+                <p class="publication-venue">ICIP 2019</p>
+              </div>
+              <div class="publication-record-links" aria-label="Self-supervised Audio Spatialization with Correspondence Classifier links"><a href="https://arxiv.org/pdf/1905.05375.pdf" target="_blank" rel="noopener noreferrer">Paper</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2019" data-category="image" data-featured="false" data-description="" data-image-path="images/publications/cvpr19_MSGAN.jpg" data-video-path="" data-poster-path="">
+              <div>
+                <h4 class="publication-title">Mode Seeking Generative Adversarial Networks for Diverse Image Synthesis</h4>
+                <p class="publication-authors">Qi Mao*, <strong class="publication-self-author">Hsin-Ying Lee</strong>*, Hung-Yu Tseng*, Siwei Ma, and Ming-Hsuan Yang</p>
+                <p class="publication-venue">CVPR 2019</p>
+              </div>
+              <div class="publication-record-links" aria-label="Mode Seeking Generative Adversarial Networks for Diverse Image Synthesis links"><a href="https://arxiv.org/abs/1903.05628" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://github.com/HelenMao/MSGAN" target="_blank" rel="noopener noreferrer">Code</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2019" data-category="image" data-featured="true" data-description="" data-image-path="" data-video-path="videos/publications/optimized/final.mp4" data-poster-path="videos/publications/optimized/final.jpg">
+              <div>
+                <h4 class="publication-title">Diverse Image-to-Image Translation via Disentangled Representations</h4>
+                <p class="publication-authors"><strong class="publication-self-author">Hsin-Ying Lee</strong>*, Hung-Yu Tseng*, Jia-Bin Huang, Maneesh Kumar Singh, and Ming-Hsuan Yang</p>
+                <p class="publication-venue">ECCV 2018 (oral), IJCV 2019</p>
+              </div>
+              <div class="publication-record-links" aria-label="Diverse Image-to-Image Translation via Disentangled Representations links"><a href="https://arxiv.org/abs/1808.00948" target="_blank" rel="noopener noreferrer">Paper (conference)</a><a href="https://arxiv.org/abs/1905.01270" target="_blank" rel="noopener noreferrer">Paper (journal)</a><a href="https://hsinyinglee.com/Project_page/DRIT/" target="_blank" rel="noopener noreferrer">Project</a><a href="https://github.com/HsinYingLee/DRIT" target="_blank" rel="noopener noreferrer">Code</a></div>
+            </li>
+            </ul>
+          </section>
+          <section class="publication-year" data-publication-year aria-labelledby="publication-year-2018">
+            <h3 id="publication-year-2018">2018</h3>
+            <ul>
+            <li class="publication-record" data-publication-record data-year="2018" data-category="image" data-featured="false" data-description="" data-image-path="images/publications/paper_subgan.png" data-video-path="" data-poster-path="">
+              <div>
+                <h4 class="publication-title">Sub-GAN: An Unsupervised Generative Model via Subspaces</h4>
+                <p class="publication-authors">Jie Liang, Jufeng Yang, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Kai Wang, and Ming-Hsuan Yang</p>
+                <p class="publication-venue">ECCV 2018</p>
+              </div>
+              <div class="publication-record-links" aria-label="Sub-GAN: An Unsupervised Generative Model via Subspaces links"><a href="https://faculty.ucmerced.edu/mhyang/papers/eccv2018_subgan.pdf" target="_blank" rel="noopener noreferrer">Paper</a></div>
+            </li>
+            </ul>
+          </section>
+          <section class="publication-year" data-publication-year aria-labelledby="publication-year-2017">
+            <h3 id="publication-year-2017">2017</h3>
+            <ul>
+            <li class="publication-record" data-publication-record data-year="2017" data-category="other" data-featured="false" data-description="" data-image-path="" data-video-path="videos/publications/optimized/sorting.mp4" data-poster-path="videos/publications/optimized/sorting.jpg">
+              <div>
+                <h4 class="publication-title">Unsupervised Representation Learning by Sorting Sequences</h4>
+                <p class="publication-authors"><strong class="publication-self-author">Hsin-Ying Lee</strong>, Jia-Bin Huang, Maneesh Kumar Singh, and Ming-Hsuan Yang</p>
+                <p class="publication-venue">ICCV 2017</p>
+              </div>
+              <div class="publication-record-links" aria-label="Unsupervised Representation Learning by Sorting Sequences links"><a href="https://arxiv.org/abs/1708.01246" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://hsinyinglee.com/Project_page/OPN/" target="_blank" rel="noopener noreferrer">Project</a><a href="https://github.com/HsinYingLee/OPN" target="_blank" rel="noopener noreferrer">Code</a></div>
+            </li>
+            <li class="publication-record" data-publication-record data-year="2017" data-category="other" data-featured="false" data-description="" data-image-path="images/publications/paper_dac.png" data-video-path="" data-poster-path="">
+              <div>
+                <h4 class="publication-title">Graph-Based Logic Bit Slicing for Datapath-Aware Placement</h4>
+                <p class="publication-authors">Chau-Chin Huang, Bo-Qiao Lin, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Yao-Wen Chang, Kuo-Sheng Wu, and Jun-Zhi Yang</p>
+                <p class="publication-venue">DAC 2017</p>
+              </div>
+              <div class="publication-record-links" aria-label="Graph-Based Logic Bit Slicing for Datapath-Aware Placement links"><a href="https://ieeexplore.ieee.org/document/8060443" target="_blank" rel="noopener noreferrer">Paper</a></div>
+            </li>
+            </ul>
+          </section>
+          <section class="publication-year" data-publication-year aria-labelledby="publication-year-2016">
+            <h3 id="publication-year-2016">2016</h3>
+            <ul>
+            <li class="publication-record" data-publication-record data-year="2016" data-category="other" data-featured="false" data-description="" data-image-path="images/publications/paper_deblur.png" data-video-path="" data-poster-path="">
+              <div>
+                <h4 class="publication-title">Soft-Segmentation Guided Object Motion Deblurring</h4>
+                <p class="publication-authors">Jinshan Pan, Zhe Hu, <strong class="publication-self-author">Hsin-Ying Lee</strong>, and Ming-Hsuan Yang</p>
+                <p class="publication-venue">CVPR 2016</p>
+              </div>
+              <div class="publication-record-links" aria-label="Soft-Segmentation Guided Object Motion Deblurring links"><a href="https://pdfs.semanticscholar.org/8f34/d07c4490f00a6ee658d902e723eb3797f026.pdf" target="_blank" rel="noopener noreferrer">Paper</a></div>
+            </li>
+            </ul>
+          </section>
+          <section class="publication-year" data-publication-year aria-labelledby="publication-year-2015">
+            <h3 id="publication-year-2015">2015</h3>
+            <ul>
+            <li class="publication-record" data-publication-record data-year="2015" data-category="other" data-featured="false" data-description="" data-image-path="images/publications/paper_placement.png" data-video-path="" data-poster-path="">
+              <div>
+                <h4 class="publication-title">Detailed-routability-driven analytical placement for mixed-size designs with technology and region constraints</h4>
+                <p class="publication-authors">Chau-Chin Huang, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Bo-Qiao Lin, Sheng-Wei Yang, Chin-Hao Chang, Szu-To Chen, Yao-Wen Chang</p>
+                <p class="publication-venue">ICCAD 2015</p>
+              </div>
+              <div class="publication-record-links" aria-label="Detailed-routability-driven analytical placement for mixed-size designs with technology and region constraints links"><a href="https://media.wix.com/ugd/4e32a1_c25daca77a7d433bb7562ceb0a612c67.pdf" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://www.ispd.cc/contests/15/ispd2015contest.html" target="_blank" rel="noopener noreferrer">Contest page</a></div>
+            </li>
+            </ul>
+          </section>
+          <section class="publication-year" data-publication-year aria-labelledby="publication-year-2013">
+            <h3 id="publication-year-2013">2013</h3>
+            <ul>
+            <li class="publication-record" data-publication-record data-year="2013" data-category="other" data-featured="false" data-description="" data-image-path="images/publications/paper_d2d.png" data-video-path="" data-poster-path="">
+              <div>
+                <h4 class="publication-title">Bio-inspired proximity discovery and synchronization for D2D communications</h4>
+                <p class="publication-authors">Shih-Lung Chao, <strong class="publication-self-author">Hsin-Ying Lee</strong>, Ching-Chun Chou, Hung-Yu Wei</p>
+                <p class="publication-venue">IEEE communications letters, 2013</p>
+              </div>
+              <div class="publication-record-links" aria-label="Bio-inspired proximity discovery and synchronization for D2D communications links"><a href="https://media.wix.com/ugd/4e32a1_9e374e2f28cd4422b63002238b184f91.pdf" target="_blank" rel="noopener noreferrer">Paper</a></div>
+            </li>
+            </ul>
+          </section>
+        </div>
+              <!-- generated-publication-archive:end -->
             </div>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
+        </div>
+      </section>
 
-  <!-- Illoca -->
-  <section id="illoca" class="illoca-section" aria-labelledby="illoca-title">
-    <div class="container">
-      <div class="section-kicker">Current Work</div>
-      <div class="illoca-intro">
-        <h2 id="illoca-title" class="section-title">Building AI-native design tools at illoca</h2>
-        <p class="illoca-lede">
-          illoca is building AI-native tools for 2D drafting and 3D modeling. Our products keep AI output editable so designers can move from intent to structured design data.
-        </p>
-      </div>
-
-      <div class="product-grid">
-        <article class="product-card product-card-plamo" aria-labelledby="plamo-title">
-          <div class="product-card-copy">
-            <p class="product-status">Public beta</p>
-            <h3 id="plamo-title">Plamo</h3>
-            <p class="product-description">Plamo is an agentic 3D workspace for architecture, engineering, and construction. Turn drawings and design briefs into editable, parametric models you can refine, section, and export to your CAD tools.</p>
-            <ul class="product-features" aria-label="Plamo features">
-              <li>Drawings to 3D</li>
-              <li>Editable parametric models</li>
-              <li>Sections &amp; saved views</li>
-              <li>CAD export</li>
-            </ul>
-            <div class="product-actions">
-              <a href="https://app.illoca.com/plamo" target="_blank" rel="noopener noreferrer">Try Plamo for free</a>
-              <a href="https://illoca.com/plamo" target="_blank" rel="noopener noreferrer">Learn more</a>
-            </div>
-          </div>
-          <div class="product-card-media">
-            <video src="videos/illoca/optimized/plamo-brewery-fitout.mp4" poster="videos/illoca/optimized/plamo-brewery-fitout.jpg" data-autoplay muted loop playsinline controls preload="none" width="1280" height="720" aria-label="Brewery Fit-out modeled in Plamo"></video>
-          </div>
-          <div class="plamo-projects" id="plamo-demos">
-            <div class="plamo-projects-heading">
-              <h4>Plamo workflow demos</h4>
-            </div>
-            <div class="plamo-project-grid">
-              <article class="plamo-project-card">
-                <video src="videos/illoca/optimized/plamo-metro-station.mp4" poster="videos/illoca/optimized/plamo-metro-station.jpg" controls playsinline preload="none" width="544" height="680" aria-label="Metro Station Coordination demo"></video>
-                <span class="plamo-project-index">Multi-floor coordination</span>
-                <strong>Metro Station Coordination</strong>
-                <a class="plamo-project-link" href="https://x.com/app_plamo/status/2123241684930879515" target="_blank" rel="noopener noreferrer" aria-label="View Metro Station Coordination on X">View on X</a>
-              </article>
-              <article class="plamo-project-card">
-                <video src="videos/illoca/optimized/plamo-office-layout.mp4" poster="videos/illoca/optimized/plamo-office-layout.jpg" controls playsinline preload="none" width="540" height="960" aria-label="Office Layout Options demo"></video>
-                <span class="plamo-project-index">Layout alternatives</span>
-                <strong>Office Layout Options</strong>
-                <a class="plamo-project-link" href="https://x.com/app_plamo/status/2112605965648527807" target="_blank" rel="noopener noreferrer" aria-label="View Office Layout Options on X">View on X</a>
-              </article>
-              <article class="plamo-project-card">
-                <video src="videos/illoca/optimized/plamo-structural-buildup.mp4" poster="videos/illoca/optimized/plamo-structural-buildup.jpg" controls playsinline preload="none" width="540" height="960" aria-label="Structural Buildup demo"></video>
-                <span class="plamo-project-index">Assembly sections</span>
-                <strong>Structural Buildup</strong>
-                <a class="plamo-project-link" href="https://x.com/app_plamo/status/2116262080655376483" target="_blank" rel="noopener noreferrer" aria-label="View Structural Buildup on X">View on X</a>
-              </article>
-              <article class="plamo-project-card">
-                <video src="videos/illoca/optimized/plamo-tennis-export.mp4" poster="videos/illoca/optimized/plamo-tennis-export.jpg" controls playsinline preload="none" width="540" height="960" aria-label="Tennis Clubhouse Export demo"></video>
-                <span class="plamo-project-index">CAD handoff</span>
-                <strong>Tennis Clubhouse Export</strong>
-                <a class="plamo-project-link" href="https://www.instagram.com/p/DeSBzPAGkTI/" target="_blank" rel="noopener noreferrer" aria-label="View Tennis Clubhouse Export on Instagram">View on Instagram</a>
-              </article>
-            </div>
-          </div>
-        </article>
-
-        <article class="product-card product-card-tracing" aria-labelledby="tracing-paper-title">
-          <div class="product-card-copy">
-            <p class="product-status">Architectural design</p>
-            <h3 id="tracing-paper-title">Tracing Paper</h3>
-            <p class="product-description">illoca is creating an intelligent canvas for architectural design: a way for architects to stay close to sketches, markups, references, and language while producing editable 2D and 3D design data.</p>
-            <p class="product-description">The product direction is simple: keep the creative act lightweight, make the AI outputs editable, and let designers move fluidly between early concepts and structured architectural representations.</p>
-            <div class="product-actions">
-              <a href="https://illoca.com/" target="_blank" rel="noopener noreferrer">illoca.com</a>
-              <a href="https://www.linkedin.com/company/illoca/posts/?feedView=all" target="_blank" rel="noopener noreferrer">Illoca LinkedIn</a>
-              <a href="https://www.instagram.com/app.illoca/" target="_blank" rel="noopener noreferrer">Illoca Instagram</a>
-            </div>
-          </div>
-          <div class="product-card-media tracing-paper-media" id="illoca-demos">
-            <h4 class="media-heading">App demos</h4>
-            <div class="media-grid">
-              <figure class="media-slot">
-                <video src="videos/illoca/optimized/prompted-plans.mp4" poster="videos/illoca/optimized/prompted-plans.jpg" data-autoplay muted loop playsinline preload="none" width="1280" height="720" aria-label="Prompted plans demo"></video>
-                <figcaption>
-                  <span>Prompted plans</span>
-                </figcaption>
-              </figure>
-              <figure class="media-slot">
-                <video src="videos/illoca/optimized/adaptive-massing.mp4" poster="videos/illoca/optimized/adaptive-massing.jpg" data-autoplay muted loop playsinline preload="none" width="1280" height="720" aria-label="Adaptive massing demo"></video>
-                <figcaption>
-                  <span>Adaptive massing</span>
-                </figcaption>
-              </figure>
-              <figure class="media-slot">
-                <video src="videos/illoca/optimized/instant-facades.mp4" poster="videos/illoca/optimized/instant-facades.jpg" data-autoplay muted loop playsinline preload="none" width="1280" height="720" aria-label="Instant facades demo"></video>
-                <figcaption>
-                  <span>Instant facades</span>
-                </figcaption>
-              </figure>
-              <figure class="media-slot">
-                <video src="videos/illoca/optimized/agentic-refinement.mp4" poster="videos/illoca/optimized/agentic-refinement.jpg" data-autoplay muted loop playsinline preload="none" width="1280" height="720" aria-label="Agentic refinement demo"></video>
-                <figcaption>
-                  <span>Agentic refinement</span>
-                </figcaption>
-              </figure>
-            </div>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- News -->
-  <section id="news" class="news-section" aria-labelledby="news-title">
-    <div class="container">
-      <h2 id="news-title" class="section-title">News</h2>
-      <hr>
-      <div class="news-container">
-        <div class="news-recent" aria-label="Latest news in reverse chronological order">
-          <ul class="news-list">
-            <li><i class="tiny material-icons" aria-hidden="true">work</i><span class="news-text">08/2026: <a href="https://illoca.com/plamo" target="_blank" rel="noopener noreferrer"><b>Plamo is now live</b></a>, bringing agentic AI to editable, parametric 3D design.</span></li>
-            <li><i class="tiny material-icons" aria-hidden="true">work</i><span class="news-text">05/2026: <b>illoca came out of stealth mode</b> with Tracing Paper for AI-native architectural design.</span></li>
-            <li><i class="tiny material-icons" aria-hidden="true">library_books</i><span class="news-text">02/2025: Three papers are accepted to&nbsp;<b>CVPR 2025 (1 highlight)</b></span></li>
-            <li><i class="tiny material-icons" aria-hidden="true">work</i><span class="news-text">01/2025: Joined <b>illoca</b> as CTO and founding member.</span></li>
-          </ul>
-          <ul class="news-list">
-            <li><i class="tiny material-icons" aria-hidden="true">library_books</i><span class="news-text">01/2025: Four papers are accepted to&nbsp;<b>ICLR 2025</b></span></li>
-            <li><i class="tiny material-icons" aria-hidden="true">library_books</i><span class="news-text">09/2024: One paper is accepted to&nbsp;<b>NeurIPS 2024</b></span></li>
-            <li><i class="tiny material-icons" aria-hidden="true">library_books</i><span class="news-text">05/2024: One paper is accepted to&nbsp;<b>ECCV 2024</b></span></li>
-            <li><i class="tiny material-icons" aria-hidden="true">library_books</i><span class="news-text">02/2024: Four papers are accepted to&nbsp;<b>CVPR 2024 (1 spotlight)</b></span></li>
-          </ul>
+      <section class="experience-section section-wrap" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <h2 id="experience-title">Experience &amp; education</h2>
         </div>
 
-        <details class="news-archive">
-          <summary>
-            <span>Older news archive</span>
-            <i class="tiny material-icons" aria-hidden="true">expand_more</i>
-          </summary>
-          <div class="news-archive-grid">
-            <ul class="news-list">
-              <li><i class="tiny material-icons" aria-hidden="true">library_books</i><span class="news-text">12/2023: One paper is accepted to&nbsp;<b>ICLR 2024</b></span></li>
-              <li><i class="tiny material-icons" aria-hidden="true">library_books</i><span class="news-text">09/2023: One paper is accepted to&nbsp;<b>SIGGRAPH Asia 2023</b></span></li>
-              <li><i class="tiny material-icons" aria-hidden="true">library_books</i><span class="news-text">07/2023: Two papers are accepted to&nbsp;<b>ICCV 2023</b></span></li>
-              <li><i class="tiny material-icons" aria-hidden="true">library_books</i><span class="news-text">04/2023: One paper is accepted to&nbsp;<b>ICML 2023</b></span></li>
-              <li><i class="tiny material-icons" aria-hidden="true">library_books</i><span class="news-text">02/2023: Five papers are accepted to&nbsp;<b>CVPR 2023 (1 highlight)</b></span></li>
-              <li><i class="tiny material-icons" aria-hidden="true">library_books</i><span class="news-text">01/2023: One paper is accepted to&nbsp;<b>ICLR 2023 (oral)</b></span></li>
-              <li><i class="tiny material-icons" aria-hidden="true">library_books</i><span class="news-text">07/2022: Three papers are accepted to&nbsp;<b>ECCV 2022</b></span></li>
-              <li><i class="tiny material-icons" aria-hidden="true">library_books</i><span class="news-text">12/2021: Two papers are accepted to&nbsp;<b>CVPR 2022</b></span></li>
-              <li><i class="tiny material-icons" aria-hidden="true">library_books</i><span class="news-text">12/2021: One paper is accepted to&nbsp;<b>ICLR 2022</b></span></li>
-            </ul>
-            <ul class="news-list">
-              <li><i class="tiny material-icons" aria-hidden="true">work</i><span class="news-text">07/2020: <span class="news-highlight">Joining Snap Research!</span></span></li>
-              <li><i class="tiny material-icons" aria-hidden="true">library_books</i><span class="news-text">07/2020: Four papers are accepted to&nbsp;<b>ECCV 2020 (1 spotlight)</b></span></li>
-              <li><i class="tiny material-icons" aria-hidden="true">library_books</i><span class="news-text">12/2019: One paper is accepted to&nbsp;<b>ICLR 2020 (spotlight)</b></span></li>
-              <li><i class="tiny material-icons" aria-hidden="true">library_books</i><span class="news-text">12/2019: One paper is accepted to&nbsp;<b>IJCV 2019</b></span></li>
-              <li><i class="tiny material-icons" aria-hidden="true">library_books</i><span class="news-text">09/2019: One paper is accepted to&nbsp;<b>NeurIPS 2019</b></span></li>
-              <li><i class="tiny material-icons" aria-hidden="true">work</i><span class="news-text">05/2019: <span class="news-highlight">Google Internship, MTV</span></span></li>
-              <li><i class="tiny material-icons" aria-hidden="true">library_books</i><span class="news-text">04/2019: One paper is accepted to&nbsp;<b>ICIP 2019</b></span></li>
-              <li><i class="tiny material-icons" aria-hidden="true">library_books</i><span class="news-text">02/2019: One paper is accepted to&nbsp;<b>CVPR 2019</b></span></li>
-              <li><i class="tiny material-icons" aria-hidden="true">work</i><span class="news-text">12/2018: <span class="news-highlight">Google Internship, SNV</span></span></li>
-              <li><i class="tiny material-icons" aria-hidden="true">library_books</i><span class="news-text">07/2018: Two papers are accepted to&nbsp;<b>ECCV 2018 (1 oral)</b></span></li>
-              <li><i class="tiny material-icons" aria-hidden="true">work</i><span class="news-text">05/2018: <span class="news-highlight">Nvidia Internship, Santa Clara</span>&nbsp;Audio-Visual Modeling</span></li>
-              <li><i class="tiny material-icons" aria-hidden="true">library_books</i><span class="news-text">07/2017: One paper is accepted to&nbsp;<b>ICCV 2017</b></span></li>
-              <li><i class="tiny material-icons" aria-hidden="true">work</i><span class="news-text">05/2017: <span class="news-highlight">Google Internship, MTV</span>&nbsp;Video Highlights / Video Summarization</span></li>
-              <li><i class="tiny material-icons" aria-hidden="true">school</i><span class="news-text">08/2016: Started my PhD at&nbsp;<a href="https://www.ucmerced.edu/" target="_blank" rel="noopener noreferrer">UC Merced</a></span></li>
-            </ul>
-          </div>
-        </details>
+        <ol class="experience-list">
+          <li class="experience-row">
+            <p class="experience-date"><time datetime="2025">2025–present</time></p>
+            <div class="experience-copy">
+              <h3>illoca</h3>
+              <p class="experience-role">CTO &amp; Founding Member</p>
+            </div>
+          </li>
+          <li class="experience-row">
+            <p class="experience-date"><time datetime="2020">2020</time>–<time datetime="2025">2025</time></p>
+            <div class="experience-copy">
+              <h3>Snap Research</h3>
+              <p>Led the 3D and 4D generation team.</p>
+            </div>
+          </li>
+          <li class="experience-row">
+            <p class="experience-date">2017–2019</p>
+            <div class="experience-copy">
+              <h3>Internships</h3>
+              <p>Google (2017, 2018, 2019) · NVIDIA (2018)</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="education-compact" id="education" aria-labelledby="education-title">
+          <h3 id="education-title">Education</h3>
+          <ul>
+            <li>
+              <span>2016–2020</span>
+              <span>Ph.D. in EECS · University of California, Merced</span>
+              <span class="education-note">Advisor: <a href="https://faculty.ucmerced.edu/mhyang/" target="_blank" rel="noopener noreferrer">Ming-Hsuan Yang</a></span>
+            </li>
+            <li>
+              <span>2015–2016</span>
+              <span>M.S. in Electrical Engineering · University of Southern California</span>
+            </li>
+            <li>
+              <span>2010–2014</span>
+              <span>B.S. in Electrical Engineering · National Taiwan University</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="footer-main">
+        <div>
+          <p class="footer-name">Hsin-Ying Lee</p>
+          <p class="footer-role">CTO &amp; Founding Member at illoca</p>
+        </div>
+        <a class="footer-email" href="mailto:hsinyinglee@illoca.com">hsinyinglee@illoca.com</a>
       </div>
-    </div>
-  </section>
-
-  <!-- Publication -->
-  <section id="publication" class="publication-section" aria-labelledby="publication-title">
-    <div class="container">
-      <h2 id="publication-title" class="section-title">Publications</h2>
-      <hr>
-
-      <!-- Publication Categories -->
-      <div class="pub-categories">
-        <button type="button" class="category-btn active" data-category="all" aria-pressed="true">All</button>
-        <button type="button" class="category-btn" data-category="image" aria-pressed="false">Image</button>
-        <button type="button" class="category-btn" data-category="video" aria-pressed="false">Video</button>
-        <button type="button" class="category-btn" data-category="3d" aria-pressed="false">3D/4D</button>
-        <button type="button" class="category-btn" data-category="other" aria-pressed="false">Others</button>
+      <div class="footer-bottom">
+        <span>© Hsin-Ying Lee</span>
+        <nav aria-label="Social profiles">
+          <a href="https://scholar.google.com/citations?user=SeozinYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+          <a href="https://www.linkedin.com/in/hsin-ying-lee-11259aaa/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/HsinYingLee" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
       </div>
-
-      <div id="publications-container">
-        <!-- Publications will be dynamically inserted here -->
-      </div>
-    </div>
-  </section>
-
-  <!-- Education -->
-  <section id="education" class="education-section" aria-labelledby="education-title">
-    <div class="container">
-      <h2 id="education-title" class="section-title">Education</h2>
-      <hr>
-
-      <div class="education-list">
-        <article class="education-item">
-          <a class="education-thumb" href="https://www.ucmerced.edu/" target="_blank" rel="noopener noreferrer">
-            <img src="images/education/ucmerced.jpg" alt="University of California, Merced" loading="lazy">
-          </a>
-          <div class="education-copy">
-            <div class="degree"><b>Ph.D.</b> in EECS, University of California, Merced, California, USA</div>
-            <div class="date">Sep. 2016 - May. 2020</div>
-          </div>
-        </article>
-
-        <article class="education-item">
-          <a class="education-thumb" href="https://www.usc.edu/" target="_blank" rel="noopener noreferrer">
-            <img src="images/education/usc.png" alt="University of Southern California" loading="lazy">
-          </a>
-          <div class="education-copy">
-            <div class="degree"><b>M.S.</b> in Electrical Engineering, University of Southern California, Los Angeles, California, USA</div>
-            <div class="date">Sep. 2015 - Aug. 2016</div>
-          </div>
-        </article>
-
-        <article class="education-item">
-          <a class="education-thumb" href="https://www.ntu.edu.tw/" target="_blank" rel="noopener noreferrer">
-            <img src="images/education/ntu.png" alt="National Taiwan University" loading="lazy">
-          </a>
-          <div class="education-copy">
-            <div class="degree"><b>B.S.</b> in Electrical Engineering, National Taiwan University, Taipei, Taiwan</div>
-            <div class="date">Sep. 2010 - Jun. 2014</div>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-layout">
-      <div class="footer-intro">
-        <span class="footer-name">Hsin-Ying Lee</span>
-        <p>CTO at illoca, building Plamo and Tracing Paper—AI-native tools for editable design.</p>
-      </div>
-      <div class="footer-links" aria-label="Footer links">
-        <a href="https://illoca.com/plamo" target="_blank" rel="noopener noreferrer">Plamo</a>
-        <a href="https://illoca.com/" target="_blank" rel="noopener noreferrer">illoca</a>
-        <a href="https://www.instagram.com/app.illoca/" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a href="#publication">Selected research</a>
-        <a href="https://scholar.google.com/citations?user=SeozinYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-        <a href="https://github.com/HsinYingLee" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://twitter.com/hyjameslee" target="_blank" rel="noopener noreferrer">Twitter</a>
-      </div>
-      <div class="footer-email">hsinyinglee [at] illoca.com</div>
-    </div>
-  </footer>
-
-
-  <!--  Scripts-->
-  <script src="js/site.js?v=20260717b"></script>
-  <script src="js/publications.js?v=20260717a"></script>
-
+    </footer>
   </body>
 </html>
