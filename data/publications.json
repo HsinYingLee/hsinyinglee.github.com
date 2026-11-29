@@ -260,9 +260,10 @@
   },
   {
     "imageUrl": "images/publications/cvpr24_dmp.png",
-    "title": "Exploiting Diffusion Prior for Generalizable Pixel-Level Semantic Prediction",
+    "title": "Exploiting Diffusion Prior for Generalizable Dense Prediction",
     "description": "",
-    "authors": "Hsin-Ying Lee, Hsin-Ying Lee, Hung-Yu Tseng, Ming-Hsuan Yang",
+    "authors": "Hsin-Ying Lee, Hung-Yu Tseng, Hsin-Ying Lee, Ming-Hsuan Yang",
+    "selfAuthorIndex": 2,
     "venue": "CVPR 2024",
     "year": 2024,
     "links": [
@@ -711,10 +712,6 @@
       {
         "url": "https://github.com/NVlabs/Dancing2Music",
         "text": "Code"
-      },
-      {
-        "url": "https://hsinyinglee.com/Project_page/Dancing2Music/script.txt",
-        "text": "Script for data and models"
       },
       {
         "url": "https://hsinyinglee.com/Project_page/Dancing2Music/demo.zip",
