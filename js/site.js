@@ -566,15 +566,17 @@
       if (video.readyState >= 1) {
         pendingSeek = null;
         video.currentTime = seconds;
-        return;
+      } else {
+        pendingSeek = seconds;
+        if (!waitingForMetadata) {
+          waitingForMetadata = true;
+          video.addEventListener('loadedmetadata', seekWhenReady, { once: true });
+          video.load();
+        }
       }
 
-      pendingSeek = seconds;
-      if (!waitingForMetadata) {
-        waitingForMetadata = true;
-        video.addEventListener('loadedmetadata', seekWhenReady, { once: true });
-        video.load();
-      }
+      const playRequest = video.play();
+      if (playRequest) playRequest.catch(() => {});
     }
 
     chapterButtons.forEach(button => {
