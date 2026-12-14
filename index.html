@@ -21,8 +21,8 @@
     <meta name="twitter:description" content="Hsin-Ying Lee is CTO &amp; Founding Member at illoca, where the team builds Plamo for architects and engineering teams. Previously, he led the 3D and 4D generation team at Snap Research.">
     <meta name="twitter:image" content="https://hsinyinglee.com/images/profile/optimized/portfolio-share.jpg">
     <meta name="twitter:image:alt" content="Hsin-Ying Lee’s portrait and title alongside a 3D brewery model created in Plamo.">
-    <link rel="stylesheet" href="css/main.css?v=3">
-    <script src="js/site.js?v=4" defer></script>
+    <link rel="stylesheet" href="css/main.css?v=4">
+    <script src="js/site.js?v=5" defer></script>
   </head>
   <body id="top">
     <a class="skip-link" href="#main">Skip to content</a>
@@ -44,8 +44,9 @@
         <div class="hero-copy">
           <p class="eyebrow"><span class="accent-dot" aria-hidden="true"></span> CTO &amp; Founding Member at illoca</p>
           <h1 id="hero-title"><span>Hsin-Ying</span><em>Lee</em></h1>
-          <p class="hero-intro">At illoca, we build Plamo, an AI workspace for architects and engineering teams to create and refine 3D models. I previously led the 3D and 4D generation team at Snap Research.</p>
+          <p class="hero-intro">At illoca, we build Plamo to turn drawings and scans into editable 3D models for architects and engineers. I previously led the 3D and 4D generation team at Snap Research.</p>
           <div class="hero-links">
+            <a class="text-link" href="#scan-to-bim"><span class="text-link-label">Scan to BIM</span><span class="text-link-arrow" aria-hidden="true">↓</span></a>
             <a class="text-link" href="#demo"><span class="text-link-label">Watch the brewery demo</span><span class="text-link-arrow" aria-hidden="true">↓</span></a>
             <a class="text-link" href="#research"><span class="text-link-label">Selected research</span><span class="text-link-arrow" aria-hidden="true">↓</span></a>
           </div>
@@ -73,7 +74,113 @@
         </figure>
       </section>
 
-      <section class="demo-section" id="work" aria-labelledby="demo-title">
+      <section class="work-section" id="work" aria-label="Selected work">
+        <article class="scan-bim-case" id="scan-to-bim" aria-labelledby="scan-bim-title">
+          <div class="scan-bim-inner">
+            <div class="demo-heading scan-bim-heading">
+              <div>
+                <p class="section-index">illoca · Rotterdam, Netherlands</p>
+                <h2 id="scan-bim-title">Scan to BIM</h2>
+              </div>
+              <div class="demo-intro">
+                <p class="demo-note">We turned a point cloud of a Rotterdam process facility into an editable Revit model. Engineers can select individual pipes, valves, and equipment.</p>
+                <a class="case-explore-link" href="https://illoca.com/scan-to-bim" target="_blank" rel="noopener noreferrer">View the illoca case study <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+
+            <dl class="scan-bim-metrics" aria-label="Metrics for the Rotterdam example">
+              <div><dt>Modeled elements</dt><dd>2,037</dd></div>
+              <div><dt>Parametric Revit families</dt><dd>172</dd></div>
+              <div><dt>Hours from scan to model</dt><dd>10</dd></div>
+            </dl>
+
+            <div class="scan-bim-feature-grid">
+              <figure class="scan-bim-comparison-figure">
+                <div class="scan-comparison" data-scan-comparison>
+                  <div class="scan-comparison-model-layer">
+                    <img
+                      class="scan-comparison-model"
+                      src="images/illoca/scan-to-bim/overview-model-1200.webp"
+                      srcset="images/illoca/scan-to-bim/overview-model-1200.webp 1200w, images/illoca/scan-to-bim/overview-model-2400.webp 2400w"
+                      sizes="(max-width: 980px) 100vw, 68vw"
+                      alt="Editable Revit model of the scanned Rotterdam process facility."
+                      width="1200"
+                      height="668"
+                      loading="lazy"
+                      decoding="async">
+                    <span class="scan-comparison-label scan-comparison-label-model" aria-hidden="true">Revit model</span>
+                  </div>
+                  <div class="scan-comparison-cloud">
+                    <img
+                      src="images/illoca/scan-to-bim/overview-scan-1200.webp"
+                      srcset="images/illoca/scan-to-bim/overview-scan-1200.webp 1200w, images/illoca/scan-to-bim/overview-scan-2400.webp 2400w"
+                      sizes="(max-width: 980px) 100vw, 68vw"
+                      alt="Point cloud scan of the Rotterdam process facility."
+                      width="1200"
+                      height="668"
+                      loading="lazy"
+                      decoding="async">
+                    <span class="scan-comparison-label scan-comparison-label-cloud" aria-hidden="true">Point cloud</span>
+                  </div>
+                  <input
+                    class="scan-comparison-range"
+                    type="range"
+                    min="0"
+                    max="100"
+                    step="1"
+                    value="50"
+                    aria-label="Compare the point cloud with the Revit model"
+                    aria-valuetext="50 percent point cloud and 50 percent Revit model"
+                    aria-describedby="scan-bim-comparison-help"
+                    data-comparison-range
+                    hidden>
+                  <span class="scan-comparison-divider" aria-hidden="true"></span>
+                  <span class="scan-comparison-handle" aria-hidden="true" hidden></span>
+                </div>
+                <figcaption class="scan-comparison-help" id="scan-bim-comparison-help" hidden>Drag the divider or use the arrow keys to compare the scan and model.</figcaption>
+                <noscript><p class="scan-comparison-noscript">The point cloud appears on the left and the Revit model on the right.</p></noscript>
+                <p class="scan-bim-source"><a href="https://www.navvis.com/resources/specifications/navvis-vlx-point-cloud-process-facility" target="_blank" rel="noopener noreferrer">Request the original point cloud from NavVis</a>.</p>
+              </figure>
+
+              <figure class="scan-bim-film">
+                <video controls preload="none" playsinline width="864" height="1080" poster="videos/illoca/optimized/scan-to-bim.jpg" aria-label="Industrial hall scan converted to construction drawings">
+                  <source src="videos/illoca/optimized/scan-to-bim.mp4" type="video/mp4">
+                  Your browser does not support embedded video. <a href="videos/illoca/optimized/scan-to-bim.mp4">Open the Scan to BIM film</a>.
+                </video>
+                <figcaption>
+                  <span class="scan-bim-film-title">Industrial hall · 15 s</span>
+                  <span>Watch a different scan become a set of 12 drawings. <a href="https://illoca.com/docs/plamo/make-sheets" target="_blank" rel="noopener noreferrer">Learn about Plamo's drawing workflow</a>.</span>
+                </figcaption>
+              </figure>
+            </div>
+
+            <details class="scan-bim-details">
+              <summary>Inspect the equipment deck</summary>
+              <div class="scan-bim-detail-grid">
+                <figure>
+                  <a href="images/illoca/scan-to-bim/deck-scan-2400.webp" target="_blank" rel="noopener noreferrer">
+                    <img src="images/illoca/scan-to-bim/deck-scan-1200.webp" srcset="images/illoca/scan-to-bim/deck-scan-1200.webp 1200w, images/illoca/scan-to-bim/deck-scan-2400.webp 2400w" sizes="(max-width: 700px) 100vw, (max-width: 980px) 50vw, 30vw" alt="Point cloud across the process facility equipment deck." width="1200" height="631" loading="lazy" decoding="async">
+                  </a>
+                  <figcaption>Point cloud scan across the equipment deck.</figcaption>
+                </figure>
+                <figure>
+                  <a href="images/illoca/scan-to-bim/deck-model-2400.webp" target="_blank" rel="noopener noreferrer">
+                    <img src="images/illoca/scan-to-bim/deck-model-1200.webp" srcset="images/illoca/scan-to-bim/deck-model-1200.webp 1200w, images/illoca/scan-to-bim/deck-model-2400.webp 2400w" sizes="(max-width: 700px) 100vw, (max-width: 980px) 50vw, 30vw" alt="Editable model of the equipment deck and pipework." width="1200" height="631" loading="lazy" decoding="async">
+                  </a>
+                  <figcaption>Editable model of the equipment deck.</figcaption>
+                </figure>
+                <figure>
+                  <a href="images/illoca/scan-to-bim/deck-revit-2400.webp" target="_blank" rel="noopener noreferrer">
+                    <img src="images/illoca/scan-to-bim/deck-revit-1200.webp" srcset="images/illoca/scan-to-bim/deck-revit-1200.webp 1200w, images/illoca/scan-to-bim/deck-revit-2400.webp 2400w" sizes="(max-width: 700px) 100vw, (max-width: 980px) 50vw, 30vw" alt="A pipe valve selected in Revit with its family properties visible." width="1200" height="850" loading="lazy" decoding="async">
+                  </a>
+                  <figcaption>A pipe valve selected in Revit.</figcaption>
+                </figure>
+              </div>
+            </details>
+          </div>
+        </article>
+
+      <section class="demo-section" aria-labelledby="demo-title">
         <div class="demo-heading">
           <div>
             <p class="section-index" id="illoca">illoca · Plamo</p>
@@ -142,6 +249,7 @@
             </article>
           </div>
         </section>
+      </section>
       </section>
 
       <section class="research-section section-wrap" id="research" aria-labelledby="research-title">
