@@ -1,4 +1,23 @@
 (() => {
+  const comparison = document.querySelector('[data-scan-comparison]');
+  const comparisonRange = comparison?.querySelector('[data-comparison-range]');
+  const comparisonHandle = comparison?.querySelector('.scan-comparison-handle');
+  const comparisonHelp = document.getElementById('scan-bim-comparison-help');
+
+  if (comparison && comparisonRange && comparisonHandle && comparisonHelp) {
+    function updateComparison() {
+      const pointCloudPercent = Number(comparisonRange.value);
+      comparison.style.setProperty('--comparison-position', `${pointCloudPercent}%`);
+      comparisonRange.setAttribute('aria-valuetext', `${pointCloudPercent}% point cloud, ${100 - pointCloudPercent}% Revit model`);
+    }
+
+    comparisonRange.addEventListener('input', updateComparison);
+    updateComparison();
+    comparisonRange.hidden = false;
+    comparisonHandle.hidden = false;
+    comparisonHelp.hidden = false;
+  }
+
   const research = document.getElementById('research');
   const selectedResults = document.getElementById('publication-selected-results');
   const archive = document.getElementById('publication-archive');
@@ -566,15 +585,17 @@
       if (video.readyState >= 1) {
         pendingSeek = null;
         video.currentTime = seconds;
-        return;
+      } else {
+        pendingSeek = seconds;
+        if (!waitingForMetadata) {
+          waitingForMetadata = true;
+          video.addEventListener('loadedmetadata', seekWhenReady, { once: true });
+          video.load();
+        }
       }
 
-      pendingSeek = seconds;
-      if (!waitingForMetadata) {
-        waitingForMetadata = true;
-        video.addEventListener('loadedmetadata', seekWhenReady, { once: true });
-        video.load();
-      }
+      const playRequest = video.play();
+      if (playRequest) playRequest.catch(() => {});
     }
 
     chapterButtons.forEach(button => {

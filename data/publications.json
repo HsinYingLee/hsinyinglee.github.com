@@ -68,7 +68,7 @@
     "year": 2025,
     "links": [
       {
-        "url": "https://openreview.net/pdf?id=LWd3njmIQd",
+        "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Mittal_UniPhy_Learning_a_Unified_Constitutive_Model_for_Inverse_Physics_Simulation_CVPR_2025_paper.pdf",
         "text": "Paper"
       }
     ],
@@ -121,12 +121,12 @@
     "posterUrl": "videos/publications/optimized/iclr25_gtr.jpg",
     "title": "GTR: Improving Large 3D Reconstruction Models through Geometry and Texture Refinement",
     "description": "",
-    "authors": "Peiye Zhuang, Songfang Han, Chaoyang Wang, Aliaksandr Siarohin, Jiaxu Zou, Michael Vasilkovsky, Vladislav Shakhrai, Sergei Korolev, Sergey Tulyakov, Hsin-Ying Lee",
+    "authors": "Peiye Zhuang, Songfang Han, Chaoyang Wang, Aliaksandr Siarohin, Jiaxu Zou, Michael Vasilkovsky, Vladislav Shakhrai, Sergey Korolev, Sergey Tulyakov, Hsin-Ying Lee",
     "venue": "ICLR 2025",
     "year": 2025,
     "links": [
       {
-        "url": "https://openreview.net/pdf?id=Oxpkn0YLG1",
+        "url": "https://arxiv.org/abs/2406.05649",
         "text": "Paper"
       },
       {
@@ -473,7 +473,7 @@
     "year": 2023,
     "links": [
       {
-        "url": "https://openreview.net/forum?id=U2WjB9xxZ9q",
+        "url": "https://arxiv.org/abs/2303.01416",
         "text": "Paper"
       }
     ],
@@ -488,7 +488,7 @@
     "year": 2022,
     "links": [
       {
-        "url": "https://people.cs.umass.edu/~zezhoucheng/edit3d/",
+        "url": "https://www.cs.virginia.edu/~zc3bp/edit3d/",
         "text": "Project"
       },
       {
@@ -511,7 +511,7 @@
         "text": "Project"
       },
       {
-        "url": "https://arxiv.org/abs/2205.07680",
+        "url": "https://arxiv.org/abs/2207.13286",
         "text": "Paper"
       }
     ],
@@ -558,7 +558,7 @@
   },
   {
     "imageUrl": "images/publications/iclr22_infinityGAN.png",
-    "title": "InfinityGAN: Towards Infinite-Resolution Image Synthesis",
+    "title": "InfinityGAN: Towards Infinite-Pixel Image Synthesis",
     "description": "",
     "authors": "Chieh Hubert Lin, Hsin-Ying Lee, Yen-Chi Cheng, Sergey Tulyakov, Ming-Hsuan Yang",
     "venue": "ICLR 2022",
@@ -588,7 +588,7 @@
         "text": "Project"
       },
       {
-        "url": "https://openreview.net/pdf?id=V5V1vGrI2z",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/5f93f983524def3dca464469d2cf9f3e-Abstract.html",
         "text": "Paper"
       }
     ],
@@ -666,7 +666,7 @@
     "imageUrl": "images/publications/paper_layout.png",
     "title": "Neural Design Network: Graphic Layout Generation with Constraints",
     "description": "",
-    "authors": "Hsin-Ying Lee, Weilong Yang, Lu Jiang, Madison Le, Irfan Essa, Haifeng Gong, Ming-Hsuan Yang",
+    "authors": "Hsin-Ying Lee, Lu Jiang, Irfan Essa, Madison Le, Haifeng Gong, Ming-Hsuan Yang, Weilong Yang",
     "venue": "ECCV 2020 (spotlight)",
     "year": 2020,
     "links": [
@@ -686,7 +686,7 @@
     "year": 2020,
     "links": [
       {
-        "url": "https://openreview.net/pdf?id=SJl5Np4tPr",
+        "url": "https://arxiv.org/abs/2001.08735",
         "text": "Paper"
       },
       {
@@ -842,12 +842,12 @@
     "imageUrl": "images/publications/paper_deblur.png",
     "title": "Soft-Segmentation Guided Object Motion Deblurring",
     "description": "",
-    "authors": "Jinshan Pan, Zhe Hu, Hsin-Ying Lee, and Ming-Hsuan Yang",
+    "authors": "Jinshan Pan, Zhe Hu, Zhixun Su, Hsin-Ying Lee, and Ming-Hsuan Yang",
     "venue": "CVPR 2016",
     "year": 2016,
     "links": [
       {
-        "url": "https://pdfs.semanticscholar.org/8f34/d07c4490f00a6ee658d902e723eb3797f026.pdf",
+        "url": "https://openaccess.thecvf.com/content_cvpr_2016/papers/Pan_Soft-Segmentation_Guided_Object_CVPR_2016_paper.pdf",
         "text": "PDF"
       }
     ],

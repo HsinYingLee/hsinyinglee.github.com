@@ -48,7 +48,7 @@
         </h5>
 
         <h5 class="header col m3 s12">
-          <div class="author"><a href="https://filebox.ece.vt.edu/~jbhuang/" target="_blank" rel="noopener noreferrer">Jia-Bin Huang</a></div>
+          <div class="author"><a href="https://jbhuang0604.github.io/" target="_blank" rel="noopener noreferrer">Jia-Bin Huang</a></div>
           <div class="school"><a href="https://www.vt.edu/" target="_blank" rel="noopener noreferrer">Virginia Tech</a></div>
         </h5>
 
@@ -93,7 +93,7 @@
       <div class="title">Abstract</div>
 We present an unsupervised representation learning approach using videos without semantic labels. 
 We leverage the temporal coherence as a supervisory signal by formulating representation learning as a sequence sorting task.
-We take temporally shuffled frames (\ie in non-chronological order) as inputs and train a convolutional neural network to sort the shuffled sequences.
+We take temporally shuffled frames (i.e., in non-chronological order) as inputs and train a convolutional neural network to sort the shuffled sequences.
 Similar to comparison-based sorting algorithms, we propose to extract features from all frame pairs and aggregate them to predict the correct order.
 As sorting shuffled image sequence requires an understanding of the statistical temporal structure of images, training with such a proxy task allows us to learn rich and generalizable visual representation.
 We validate the effectiveness of the learned representation using our method as pre-training on high-level recognition problems. 
@@ -104,28 +104,19 @@ The experimental results show that our method compares favorably against state-o
 
     <section id="paper" class="paper-section">
     <div class="row section scrollspy">
-      <div class="title">Paper and Download</div>
+      <div class="title">Paper and Code</div>
       <br>
       <div class="col s12">
         <div id='paper-thumbnail'>
-          <a href="../publication/ICCV17_OPN.pdf" target="_blank">
-            <img class="responsive-img" src="images/paper_thumbnail.jpg">
+          <a href="https://arxiv.org/abs/1708.01246" target="_blank" rel="noopener noreferrer">
+            <img class="responsive-img" src="images/paper_thumbnail.jpg" alt="OPN paper cover, Unsupervised Representation Learning by Sorting Sequences">
           </a>
         </div>
       </div>
         <div class="publ">
           <ul>
-            <li><a href="../publication/ICCV17_OPN.pdf">PAPER</a></li>
+            <li><a href="https://arxiv.org/abs/1708.01246" target="_blank" rel="noopener noreferrer">PAPER</a></li>
             <li><a href="https://github.com/HsinYingLee/OPN">Code</a></li>
-          </ul>
-          <ul>
-            <li><a href="results/UCF_train.mat">Data (UCF)</a></li>
-            <li><a href="results/HMDB_train.mat">Data (HMDB)</a></li>
-            <li><a href="results/UCF_HMDB_ACT.mat">Data (UCT+HMDB+ACT)</a></li>
-          </ul>
-          <ul>
-            <li><a href="results/UCF_OPN.caffemodel">Model</a></li>
-            <li><a href="results/UCFHMDBACT_nobn.caffemodel">Model (no batchnorm)</a></li>
           </ul>
         </div>
 
@@ -137,7 +128,7 @@ The experimental results show that our method compares favorably against state-o
       <br>
       <div class="subtitle">Bibtex</div>
       <pre>
-@inproceeding{OPN,
+@inproceedings{OPN,
     author    = {Lee, Hsin-Ying and Huang, Jia-Bin and Singh, Maneesh Kumar and Yang, Ming-Hsuan}, 
     title     = {Unsupervised Representation Learning by Sorting Sequences}, 
     booktitle = {IEEE International Conference on Computer Vision},
@@ -196,7 +187,7 @@ The experimental results show that our method compares favorably against state-o
           I. Misra, C. L. Zitnick, and M. Hebert. <a href="https://arxiv.org/pdf/1603.08561.pdf" target="blank">"Shuffle and learn: Unsupervised learning using temporal order verification"</a>. ECCV, 2016.
         </li>
         <li>&bull;
-          Vondrick, H. Pirsiavash, and A. Torralba. <a href="https://carlvondrick.com/tinyvideo/" target="_blank" rel="noopener noreferrer">"Generating videos with scene dynamics."</a>NIPS, 2016.
+          Vondrick, H. Pirsiavash, and A. Torralba. <a href="https://www.cs.columbia.edu/~vondrick/projects/tinyvideo/" target="_blank" rel="noopener noreferrer">"Generating videos with scene dynamics."</a>NIPS, 2016.
         </li>
         <li>&bull;
           X.Wang and A. Gupta. <a href="https://arxiv.org/pdf/1505.00687.pdf" target="blank">Unsupervised learning of visual representations using videos. </a>CVPR, 2015.
