@@ -18,31 +18,46 @@ p{
 .icon-block .material-icons {
     font-size: inherit;
 }
-.method-tag{
-    /*background-color: #D3D3D3;
-    border: 1px solid black; */
-    font-size: 12pt;
-    width: 10%;
-    color: #224B8D;
+.comparison-methods {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+    max-width: 100%;
+    margin: 0 auto 1rem;
 }
-.defaultmethod-tag{
+.comparison-method {
+    box-sizing: border-box;
+    max-width: 100%;
+    min-height: 2.75rem;
+    padding: 0.45rem 0.8rem;
+    border: 1px solid #224B8D;
+    border-radius: 4px;
+    background: #fff;
+    font-size: 12pt;
+    line-height: 1.2;
+    color: #224B8D;
+    cursor: pointer;
+}
+.comparison-method:hover {
+    background: #eef3fa;
+}
+.comparison-method[aria-pressed="true"] {
+    border-color: #a11c1c;
+    background: #fff1f1;
+    color: #a11c1c;
+    font-weight: bold;
+}
+.comparison-method:focus-visible {
+    outline: 2px solid #24221f;
+    outline-offset: 2px;
+}
+.method-label {
+    display: inline-block;
+    width: 30%;
+    color: red;
     font-size: 12pt;
     font-weight: bold;
-    width: 10%;
-    color: red;
-}
-.method-tag:hover{
-    #font-weight: bold;
-    cursor: pointer;
-}
-.defaultmethod-tag:hover{
-    #font-weight: bold;
-    cursor: pointer;
-}
-
-.four-columns {
-    width: 30%;
-    display: inline-block;
 }
 .five-columns {
     width: 18%;
